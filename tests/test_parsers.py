@@ -104,6 +104,53 @@ def test_fred_public_csv_rejects_anything_that_is_not_the_series(content: bytes,
         fred.observations_from_csv(content, "DGS2")
 
 
+def test_h15_column_becomes_fred_rows_and_blanks_stay_missing() -> None:
+    body = "\n".join([
+        '"Series Description","2-year constant maturity"',
+        '"Unit:","Percent:_Per_Year"',
+        '"Multiplier:","1"',
+        '"Unique Identifier: ","H15/H15/RIFLGFCY02_N.B"',
+        '"Time Period","RIFLGFCY02_N.B"',
+        "2026-12-11,4.74",
+        "2026-12-14,",
+        "2026-12-15,4.72",
+    ]).encode()
+    rows = json.loads(fred.observations_from_h15(body, "DGS2"))["observations"]
+    assert rows == [
+        {"date": "2026-12-11", "value": "4.74"},
+        {"date": "2026-12-14", "value": "."},
+        {"date": "2026-12-15", "value": "4.72"},
+    ]
+
+
+def test_h10_zip_maps_the_missing_sentinel_to_a_blank() -> None:
+    import io
+    import zipfile
+
+    xml = """<?xml version="1.0"?>
+<kf:Series SERIES_NAME="RXI_N.B.CA">
+  <frb:Obs OBS_STATUS="A" OBS_VALUE="1.4300" TIME_PERIOD="2026-12-09" />
+  <frb:Obs OBS_STATUS="ND" OBS_VALUE="-9999" TIME_PERIOD="2026-12-12" />
+  <frb:Obs OBS_STATUS="A" OBS_VALUE="1.4365" TIME_PERIOD="2026-12-11" />
+</kf:Series>"""
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as package:
+        package.writestr("H10_data.xml", xml)
+    rows = json.loads(fred.observations_from_h10_zip(buf.getvalue(), "DEXCAUS"))["observations"]
+    assert [r["value"] for r in rows] == ["1.4300", ".", "1.4365"]
+    assert "-9999" not in {r["value"] for r in rows}
+
+
+@pytest.mark.parametrize(("content", "why"), [
+    (b"<html>no</html>", "did not return a CSV"),
+    (b"Time Period,RIFLGFCY01_N.B\n2026-12-11,4.1\n", "no column"),
+    (b'"Unit:","Index"\n"Unique Identifier: ","H15/H15/RIFLGFCY02_N.B"\n', "not a percent"),
+])
+def test_h15_rejects_a_file_that_is_not_the_two_year_yield(content: bytes, why: str) -> None:
+    with pytest.raises(fred.FredCsvError, match=why):
+        fred.observations_from_h15(content, "DGS2")
+
+
 def test_fred_artifacts_keep_key_out_of_params() -> None:
     arts = fred.artifacts([spec(source="fred", key="DGS2")])
     assert all("api_key" not in a.params and a.secret_params == {"api_key": "FRED_API_KEY"}

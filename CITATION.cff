@@ -13,7 +13,7 @@ repository-code: https://github.com/shmorsi/world-shock-lab
 url: https://shmorsi.github.io/
 identifiers:
   - type: url
-    value: https://shmorsi.github.io/world-shock-lab/
+    value: https://shmorsi.github.io/shock-lab/
     description: Live site
 license: MIT
 version: 0.1.0

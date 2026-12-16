@@ -148,6 +148,28 @@ def _study() -> dict[str, Any]:
     }
 
 
+def _live_track(live_cfg: dict[str, Any], forecasts: list[dict[str, Any]],
+                scores: list[dict[str, Any]]) -> dict[str, Any]:
+    """Calendar dates with no forecast file, and how the scored cells landed.
+
+    A cell that is the proxy itself (``mechanical``) is shown and not scored.
+    """
+    cells = [c for doc in scores if doc.get("score") == 1
+             for c in doc.get("scores", []) if not c.get("mechanical")]
+    by_day: dict[str, set[str]] = {}
+    for bank, block in live_cfg["calendar"].items():
+        for raw in block["dates"]:
+            day = raw.isoformat() if hasattr(raw, "isoformat") else str(raw)[:10]
+            by_day.setdefault(day, set()).add(bank)
+    have: dict[str, set[str]] = {}
+    for doc in forecasts:
+        have.setdefault(str(doc["decision_date"])[:10], set()).add(str(doc["bank"]))
+    gap = [day for day in sorted(by_day) if not by_day[day] <= have.get(day, set())]
+    return {"scored_cells": len(cells),
+            "inside90": sum(bool(c.get("inside90")) for c in cells),
+            "gap": gap}
+
+
 def facts() -> dict[str, Any]:
     """Plain numbers (not yet formatted), grouped by topic."""
     canada = {r["outcome"]: r for r in _load(RESULTS / "m4" / "canada.json")["results"]}
@@ -187,6 +209,8 @@ def facts() -> dict[str, Any]:
     live_cfg = yaml.safe_load((ROOT / "config" / "live.yaml").read_text())
     forecasts = sorted((ROOT / "live" / "forecasts").glob("*.json"))
     scores = sorted((ROOT / "live" / "scores").glob("*.json"))
+    loaded_forecasts = [_load(p) for p in forecasts]
+    loaded_scores = [_load(p) for p in scores]
     exp_h0 = next(r for r in exp["panel"] if r["horizon"] == 0)
 
     return {
@@ -254,6 +278,7 @@ def facts() -> dict[str, Any]:
                    "test": (ev_cfg["splits"]["test"]["start"][:4],
                             ev_cfg["splits"]["test"]["end"][:4]),
                    "grid": live_cfg["grid_bp"], "horizons": live_cfg["horizons"]},
-        "live": {"forecasts": [_load(p) for p in forecasts], "scores": [_load(p) for p in scores]},
+        "live": {"forecasts": loaded_forecasts, "scores": loaded_scores,
+                 **_live_track(live_cfg, loaded_forecasts, loaded_scores)},
         "assets": len(_load(CATALOG)["outcomes"]),  # outcomes with responses on the site
     }

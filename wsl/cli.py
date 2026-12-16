@@ -199,8 +199,10 @@ def export_live() -> None:
 def _live_data(download: bool) -> tuple[dict[str, Any], LiveData, datetime]:
     """Fresh live inputs, or a clean stop when a download failed.
 
-    Without ``FRED_API_KEY`` the FRED series come from FRED's public CSV, which its website
-    does not serve to every network (GitHub's hosted runners were refused on 2026-11-11).
+    Without ``FRED_API_KEY`` the FRED series come from FRED's public CSV, retried once, and
+    then from the Board of Governors files FRED republishes if the CSV times out. GitHub's
+    hosted runners were refused by FRED's website on 2026-11-11. The API is used when the
+    key is set.
     """
     from wsl.live.data import config, failed_downloads, fred_route, live_cache, load
     from wsl.live.data import download as fetch_live

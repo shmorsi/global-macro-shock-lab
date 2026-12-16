@@ -6,8 +6,11 @@ research cache and its pins are never touched. Every forecast and score file rec
 SHA-256 and retrieval time of the bytes it used.
 
 The two FRED series (US 2-year yield, USD/CAD) come from the FRED API when ``FRED_API_KEY``
-is set, and from FRED's public CSV download when it is not: the same observations, no key.
-The URL recorded with each series says which route a file was made from.
+is set. Otherwise they come from FRED's public CSV, retried on a short timeout. If that
+download fails on the network (the failure GitHub-hosted runners hit on DGS2 and DEXCAUS),
+the same two series are read from the Board of Governors files FRED republishes: H.15 for
+DGS2 and H.10 for DEXCAUS. The URL recorded with each series says which route a file was
+made from.
 
 Event history comes from files that are either committed or fetched here:
   * FOMC: the JK surprise file (current ``main``), which lists every announcement JK has
@@ -88,11 +91,12 @@ def _jk_artifact(cfg: dict[str, Any]) -> Artifact:
 
 # FRED's website answers at once or, from some networks, not at all: GitHub's hosted runner got
 # a read timeout on every attempt on 2026-11-11 (16 minutes for two series) while other machines
-# were served. Waiting longer only delays the error, so the CSV route has a short budget.
+# were served. The CSV route keeps a short budget (one retry), then live mode reads the Board's
+# own files for these two series instead of waiting.
 CSV_TIMEOUT, CSV_RETRIES = 30.0, 1
 CSV_REFUSED = (
-    "FRED's public CSV did not answer from this machine. FRED's website refuses some networks "
-    "(GitHub's hosted runners timed out on 2026-11-11 while other machines were served). "
+    "FRED's public CSV did not answer, and the Board of Governors fallback did not either. "
+    "FRED's website refuses some networks (GitHub's hosted runners time out on fredgraph.csv). "
     "Set FRED_API_KEY, a free key (the Actions secret, or .env), so the FRED API is used, "
     "or run `uv run wsl live run` on another machine and push.")
 
@@ -104,37 +108,78 @@ def fred_route() -> str:
     return "api" if os.environ.get(fred.KEY_ENV) else "csv"
 
 
-def _fetch_fred_csv(spec: SeriesSpec, cache: RawCache, http: Http) -> FetchOutcome:
-    """One FRED series by the public CSV route, stored under the key the FRED parser reads.
-
-    The stored bytes are the CSV's rows in the JSON shape of an API response, and the record's
-    URL is the CSV address, so the provenance of every file made from them names the route.
-    """
-    key = fred.observations_key(spec.key)
-    try:
-        content, url = fred.fetch_observations_csv(http, spec.key)
-    except (FetchError, fred.FredCsvError) as exc:
-        return FetchOutcome(key, "failed", str(exc))
+def _store_obs(cache: RawCache, key: str, content: bytes, url: str) -> FetchOutcome:
     return store_outcome(key, cache.store(key, content, url=url, ext="json",
                                           content_type="application/json", repin=True))
+
+
+def _fetch_fred_public(spec: SeriesSpec, cache: RawCache, csv_http: Http, upstream_http: Http,
+                       csv_down: dict[str, bool]) -> FetchOutcome:
+    """One FRED series with no API key: retry the public CSV, then the Board's own file.
+
+    A CSV that answers with the wrong body is a failure, not a cue to try another source.
+    A timeout or an HTTP error is: once one series times out, the other skips the CSV,
+    because both are the same host. The stored URL is whichever source answered.
+    """
+    key = fred.observations_key(spec.key)
+    csv_error: str | None = None
+    if not csv_down["down"]:
+        try:
+            content, url = fred.fetch_observations_csv(csv_http, spec.key)
+        except FetchError as exc:
+            csv_down["down"] = True
+            csv_error = str(exc)
+        except fred.FredCsvError as exc:
+            return FetchOutcome(key, "failed", str(exc))
+        else:
+            return _store_obs(cache, key, content, url)
+    else:
+        csv_error = "fredgraph.csv timed out on another series; the public CSV was not tried again"
+    try:
+        content, url = fred.fetch_observations_upstream(upstream_http, spec.key)
+    except (FetchError, fred.FredCsvError) as exc:
+        return FetchOutcome(key, "failed", f"{csv_error}; fallback failed: {exc}")
+    return _store_obs(cache, key, content, url)
+
+
+def _fetch_fred_api(group: list[SeriesSpec], cache: RawCache, http: Http, csv_http: Http,
+                    csv_down: dict[str, bool]) -> list[FetchOutcome]:
+    """FRED API artifacts. Observations that fail fall through to the public route."""
+    api_out = [fetch_artifact(a, cache, http, repin=True) for a in fred.artifacts(group)]
+    failed = {o.key for o in api_out
+              if o.status in ("failed", "skipped") and "/observations/" in o.key}
+    if not failed:
+        return api_out
+    kept = [o for o in api_out if o.key not in failed and o.status not in ("failed", "skipped")]
+    recovered = [_fetch_fred_public(spec, cache, csv_http, http, csv_down) for spec in group
+                 if fred.observations_key(spec.key) in failed]
+    return kept + recovered
 
 
 def download(cfg: dict[str, Any], cache: RawCache, http: Http | None = None
              ) -> list[FetchOutcome]:
     """Fetch the current version of every live input; the newest bytes become the pin.
 
-    Without ``FRED_API_KEY`` the FRED series come from the public CSV: observations only,
-    which is all live mode reads from FRED (the API's metadata and tags are not used here).
+    With ``FRED_API_KEY`` the FRED series come from the API. Without it, or when an
+    observation download fails, they come from the public CSV and then, if that times out,
+    from the Board of Governors. Live mode reads observations only (the API's metadata and
+    tags are not used).
     """
     route = fred_route()
-    csv_http = http or Http(timeout=CSV_TIMEOUT, retries=CSV_RETRIES)
-    http = http or Http()
+    if http is None:
+        csv_http: Http = Http(timeout=CSV_TIMEOUT, retries=CSV_RETRIES)
+        http = Http()
+    else:
+        csv_http = http
+    csv_down = {"down": False}
     specs = _specs()
     outcomes: list[FetchOutcome] = []
     for source in sorted({s.source for s in specs}):
         group = [s for s in specs if s.source == source]
         if source == "fred" and route == "csv":
-            outcomes += [_fetch_fred_csv(s, cache, csv_http) for s in group]
+            outcomes += [_fetch_fred_public(s, cache, csv_http, http, csv_down) for s in group]
+        elif source == "fred":
+            outcomes += _fetch_fred_api(group, cache, http, csv_http, csv_down)
         else:
             outcomes += [fetch_artifact(a, cache, http, repin=True)
                          for a in SERIES_SOURCES[source].artifacts(group)]
@@ -168,6 +213,8 @@ def _provenance(key: str, rec: RawRecord) -> dict[str, str]:
            "url": redact_url(rec.url)}
     if rec.url.startswith(fred.CSV_URL):
         out["via"] = fred.CSV_NOTE
+    elif rec.url.startswith("https://www.federalreserve.gov/"):
+        out["via"] = fred.UPSTREAM_NOTE
     return out
 
 

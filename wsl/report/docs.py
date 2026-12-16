@@ -141,7 +141,32 @@ def readme_top(f: dict[str, Any], n: Fmt) -> str:
         else:
             live_est = n.count(len(scored))
             live_detail = when + f"{n.count(len(scored))} scored so far; a track record takes years."
+    gap = f["live"]["gap"]
+    scored_n, inside = f["live"]["scored_cells"], f["live"]["inside90"]
+    stand = []
+    if first:
+        stand.append(
+            f"Forecasts on file: the {n.date(first)} Fed and Bank of Canada decisions, "
+            f"published on {n.date(published)}, before the announcements.")
+    if scored_n:
+        stand.append(
+            f"Of the {n.count(scored_n)} scored cells that are not the proxy itself, "
+            f"{n.count(inside)} fell inside the 90% band.")
+    if gap:
+        nxt = f", and {n.date(gap[1])} is the next date on the calendar" if len(gap) > 1 else ""
+        stand.append(f"No forecast file exists for {n.date(gap[0])}{nxt}.")
+    headline = (
+        f"**In one line for investors.** A 10 bp Fed surprise moves the S&P/TSX "
+        f"{n.num(tsx['fed0'][0], 2, True)}% on announcement day "
+        f"(90% band {n.band(tsx['fed0'][1], tsx['fed0'][2])}), against "
+        f"{n.num(tsx['boc0'][0], 2, True)}% for a same-size Bank of Canada surprise. "
+        "Machine learning did not beat a linear model on the average move; it helped only on "
+        f"the {n.pct(0.05)} tail.")
     return "\n".join([
+        headline,
+        "",
+        "**Where things stand.** " + " ".join(stand),
+        "",
         f"Across {n.count(f['assets'])} assets. Each central-bank surprise is scaled to "
         "a 10 bp rise in that country's 2-year yield.",
         "",

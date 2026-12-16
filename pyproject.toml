@@ -27,7 +27,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://shmorsi.github.io/"
-"Live site" = "https://shmorsi.github.io/world-shock-lab/"
+"Live site" = "https://shmorsi.github.io/shock-lab/"
 "Case study" = "https://shmorsi.github.io/projects/world-shock-lab.html"
 Repository = "https://github.com/shmorsi/world-shock-lab"
 

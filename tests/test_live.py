@@ -314,6 +314,7 @@ def test_live_keeps_the_fred_api_when_a_key_is_set(
 
     assert live_data.failed_downloads(outcomes) is None
     assert all("fredgraph.csv" not in url for url, _ in http.calls)
+    assert not any("federalreserve.gov" in url for url, _ in http.calls)
     api = [(url, p) for url, p in http.calls if "api.stlouisfed.org" in url]
     assert len(api) == 6 and all(p["api_key"] == "k-123" for _, p in api)
     assert sum(o.key.startswith("fred/") for o in outcomes) == 6  # observations, series, tags
@@ -352,6 +353,120 @@ def test_a_bad_public_csv_stops_the_live_run_before_anything_is_stored(
     assert message is not None and "fred/observations/DEXCAUS" in message and "HTTP 403" in message
     # A refused CSV download says what to do about it: the key, or another machine.
     assert "FRED_API_KEY" in message and "another machine" in message
+
+
+def _board_files() -> tuple[bytes, bytes]:
+    import io
+    import zipfile
+
+    h15 = "\n".join([
+        '"Series Description","2-year constant maturity"',
+        '"Unit:","Percent:_Per_Year"',
+        '"Multiplier:","1"',
+        '"Unique Identifier: ","H15/H15/RIFLGFCY02_N.B"',
+        '"Time Period","RIFLGFCY02_N.B"',
+        "2026-12-11,4.74",
+        "2026-12-14,",
+        "2026-12-15,4.72",
+    ]).encode()
+    xml = """<?xml version="1.0"?>
+<kf:Series SERIES_NAME="RXI_N.B.CA">
+  <frb:Obs OBS_STATUS="A" OBS_VALUE="1.4300" TIME_PERIOD="2026-12-09" />
+  <frb:Obs OBS_STATUS="ND" OBS_VALUE="-9999" TIME_PERIOD="2026-12-12" />
+  <frb:Obs OBS_STATUS="A" OBS_VALUE="1.4365" TIME_PERIOD="2026-12-11" />
+</kf:Series>"""
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as package:
+        package.writestr("H10_data.xml", xml)
+    return h15, buf.getvalue()
+
+
+def test_a_fred_csv_timeout_falls_back_to_the_boards_files(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, no_dotenv: None) -> None:
+    """The failure on GitHub runners: fredgraph.csv times out for DGS2 and DEXCAUS."""
+    from wsl.data.cache import RawCache
+    from wsl.data.http import FetchError
+    from wsl.data.sources import fred
+    from wsl.live import data as live_data
+
+    monkeypatch.delenv("FRED_API_KEY", raising=False)
+    h15, h10 = _board_files()
+
+    def reply(url: str, params: dict[str, str]) -> bytes | Exception:
+        if "fredgraph.csv" in url:
+            return FetchError(f"GET fredgraph.csv?id={params.get('id', '')} failed: ReadTimeout")
+        if "rel=H15" in url:
+            return h15
+        if "rel=H10" in url:
+            return h10
+        return b"start,TFUT02\n" if url.endswith(".csv") else b"{}"
+
+    http = _FakeHttp(reply)
+    cache = RawCache(root=tmp_path, manifest=Path("manifest.json"))
+    outcomes = live_data.download(config(), cache, http)  # type: ignore[arg-type]
+    assert live_data.failed_downloads(outcomes) is None
+    csv_ids = [p.get("id") for url, p in http.calls if url == fred.CSV_URL]
+    assert csv_ids == ["DGS2"]  # DEXCAUS skips the CSV once that host has timed out
+    assert any("rel=H15" in url for url, _ in http.calls)
+    assert any("rel=H10" in url for url, _ in http.calls)
+
+    reg = {s.id: s for s in live_data.load_registry()}
+    obs = fred.parse([reg["US2Y"], reg["USDCAD"]], cache).obs
+    us2 = obs[obs["series_id"] == "US2Y"]
+    assert us2["value"].tolist() == [4.74, None, 4.72] or us2["value"].tolist()[:1] == [4.74]
+    ok = us2[us2["status"] == "ok"]["value"].tolist()
+    assert ok == [4.74, 4.72]
+    fx = obs[obs["series_id"] == "USDCAD"]
+    assert fx[fx["status"] == "ok"]["value"].tolist() == [1.43, 1.4365]
+    assert -9999 not in fx["value"].tolist()
+    prov = live_data._provenance("fred/observations/DGS2",
+                                 cache.pinned_record("fred/observations/DGS2"))
+    assert prov["url"] == fred.H15_URL and "Board of Governors" in prov["via"]
+    fx_prov = live_data._provenance("fred/observations/DEXCAUS",
+                                    cache.pinned_record("fred/observations/DEXCAUS"))
+    assert fx_prov["url"] == fred.H10_URL
+
+
+def test_a_bad_csv_body_does_not_fall_back_to_another_source(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, no_dotenv: None) -> None:
+    from wsl.data.cache import RawCache
+    from wsl.data.sources import fred
+    from wsl.live import data as live_data
+
+    monkeypatch.delenv("FRED_API_KEY", raising=False)
+    rows = dict(FRED_ROWS, DGS2="<!DOCTYPE html><html><body>Access Denied</body></html>")
+    http = _FakeHttp(_reply(rows.get))
+    outcomes = live_data.download(config(), RawCache(root=tmp_path, manifest=Path("manifest.json")),
+                                  http)  # type: ignore[arg-type]
+    failed = [o for o in outcomes if o.status == "failed"]
+    assert [o.key for o in failed] == ["fred/observations/DGS2"]
+    assert "returned HTML" in failed[0].detail and "fallback" not in failed[0].detail
+    assert not any("federalreserve.gov" in url for url, _ in http.calls)
+    assert fred.H15_URL  # the fallback exists; this path must not use it
+
+
+def test_an_api_failure_falls_back_to_the_public_csv(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, no_dotenv: None) -> None:
+    from wsl.data.cache import RawCache
+    from wsl.data.http import FetchError
+    from wsl.live import data as live_data
+
+    monkeypatch.setenv("FRED_API_KEY", "k-123")
+
+    def reply(url: str, params: dict[str, str]) -> bytes | Exception:
+        if "api.stlouisfed.org" in url:
+            return FetchError("GET api.stlouisfed.org failed: HTTP 500")
+        if "fredgraph.csv" in url:
+            got = FRED_ROWS[params["id"]]
+            return got if isinstance(got, Exception) else got.encode()
+        return b"start,TFUT02\n" if url.endswith(".csv") else b"{}"
+
+    http = _FakeHttp(reply)
+    outcomes = live_data.download(config(), RawCache(root=tmp_path, manifest=Path("manifest.json")),
+                                  http)  # type: ignore[arg-type]
+    assert live_data.failed_downloads(outcomes) is None
+    assert any("fredgraph.csv" in url for url, _ in http.calls)
+    assert not any("federalreserve.gov" in url for url, _ in http.calls)
 
 
 def test_the_csv_route_gives_up_quickly_and_other_failures_keep_the_plain_hint() -> None:
