@@ -1,0 +1,35 @@
+# Secrets
+.env
+
+# Raw and derived data: never committed by default (see data/SOURCES.md for the policy)
+data/raw/
+data/clean/
+data/*.duckdb
+data/*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Web
+web/public/data-local/
+web/node_modules/
+web/.next/
+web/out/
+web/dist/
+
+# Local editor/agent settings
+
+# OS
+.DS_Store
+
+# Live-mode download cache (fresh data, never pinned for research)
+data/live_cache/
+
+# Ask the decisions: embedding vectors and the local Qdrant store (rebuilt from the corpus)
+data/rag/index/

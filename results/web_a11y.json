@@ -1,0 +1,8 @@
+{
+ "checked_at": "2026-11-22T03:33:55Z",
+ "tool": "axe-core 4.10.2",
+ "rules": "wcag2a, wcag2aa, wcag21a, wcag21aa",
+ "views": 11,
+ "themes": 2,
+ "violations": 0
+}

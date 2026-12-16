@@ -1,0 +1,2514 @@
+{
+ "artifacts": {
+  "bauer_swanson/surprises": {
+   "pinned": "708606624de050cdaf6fd850a320b38d45099ab7c2398e01ba12dcece5743668",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "path": "data/raw/bauer_swanson/surprises/2026-10-12T153640Z_708606624de0.xlsx",
+     "retrieved_at": "2026-10-12T15:36:40Z",
+     "sha256": "708606624de050cdaf6fd850a320b38d45099ab7c2398e01ba12dcece5743668",
+     "size": 301655,
+     "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises-data.xlsx"
+    }
+   ]
+  },
+  "baumeister_hamilton/demand": {
+   "pinned": "ea5d57e935fa0423cc2910d6a8902798cc3f6f0efbbaa53926f26621eea26aa0",
+   "retrievals": [
+    {
+     "content_type": "application/octet-stream",
+     "path": "data/raw/baumeister_hamilton/demand/2026-10-12T153643Z_ea5d57e935fa.xlsx",
+     "retrieved_at": "2026-10-12T15:36:43Z",
+     "sha256": "ea5d57e935fa0423cc2910d6a8902798cc3f6f0efbbaa53926f26621eea26aa0",
+     "size": 48370,
+     "url": "https://drive.usercontent.google.com/download?id=1neFXLrIvGwggebQRwjmtrWK-dfQZ9NH8&export=download"
+    }
+   ]
+  },
+  "baumeister_hamilton/supply": {
+   "pinned": "00d392b04200cc2e337c16fdc13b8e25086fd92b7543f053b0e58ba5d1fcfa72",
+   "retrievals": [
+    {
+     "content_type": "application/octet-stream",
+     "path": "data/raw/baumeister_hamilton/supply/2026-10-12T153641Z_00d392b04200.xlsx",
+     "retrieved_at": "2026-10-12T15:36:41Z",
+     "sha256": "00d392b04200cc2e337c16fdc13b8e25086fd92b7543f053b0e58ba5d1fcfa72",
+     "size": 28149,
+     "url": "https://drive.usercontent.google.com/download?id=1OsA8btgm2rmDucUFngiLkwv4uywTDmya&export=download"
+    }
+   ]
+  },
+  "fred/observations/BAA10Y": {
+   "pinned": "09e988c8ae620d73327ad0e3a04bf016269f86d434a9747af9a79d60af103078",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/BAA10Y/2026-10-12T165028Z_09e988c8ae62.json",
+     "retrieved_at": "2026-10-12T16:50:28Z",
+     "sha256": "09e988c8ae620d73327ad0e3a04bf016269f86d434a9747af9a79d60af103078",
+     "size": 1009171,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BAA10Y&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/CPIAUCNS": {
+   "pinned": "238f09dbad24b4e5ded319f3aa363056f1f847f29f997979656006675ca3890f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/CPIAUCNS/2026-10-12T165031Z_238f09dbad24.json",
+     "retrieved_at": "2026-10-12T16:50:31Z",
+     "sha256": "238f09dbad24b4e5ded319f3aa363056f1f847f29f997979656006675ca3890f",
+     "size": 130948,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCNS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/CPIAUCSL": {
+   "pinned": "94e3cb7e4a44e6a7b69ad360ee01b3c24c7df6fdbf3941719cbf84cd94abb3aa",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/CPIAUCSL/2026-10-12T165038Z_94e3cb7e4a44.json",
+     "retrieved_at": "2026-10-12T16:50:38Z",
+     "sha256": "94e3cb7e4a44e6a7b69ad360ee01b3c24c7df6fdbf3941719cbf84cd94abb3aa",
+     "size": 92393,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DCOILBRENTEU": {
+   "pinned": "3796e9e8a774693a8ddac457137d5bde8af86f7ab150b80a0299e0b955f147a9",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DCOILBRENTEU/2026-10-12T165018Z_3796e9e8a774.json",
+     "retrieved_at": "2026-10-12T16:50:18Z",
+     "sha256": "3796e9e8a774693a8ddac457137d5bde8af86f7ab150b80a0299e0b955f147a9",
+     "size": 982921,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DCOILBRENTEU&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DCOILWTICO": {
+   "pinned": "52c63b324ac4d875baaf98c07ed04aeeb8061c607392c4acc86193d3c3a48b0e",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DCOILWTICO/2026-10-12T165014Z_52c63b324ac4.json",
+     "retrieved_at": "2026-10-12T16:50:14Z",
+     "sha256": "52c63b324ac4d875baaf98c07ed04aeeb8061c607392c4acc86193d3c3a48b0e",
+     "size": 1017028,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DCOILWTICO&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXBZUS": {
+   "pinned": "83c2e743e33bb912588e0ea0e362ff3515455f09af126005a1e31f1339246b5a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXBZUS/2026-10-12T164943Z_83c2e743e33b.json",
+     "retrieved_at": "2026-10-12T16:49:43Z",
+     "sha256": "83c2e743e33bb912588e0ea0e362ff3515455f09af126005a1e31f1339246b5a",
+     "size": 801973,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXBZUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXCAUS": {
+   "pinned": "f0b38c518d57a7d93398e9551062566307633f8e58f03df58881ed215b16f888",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXCAUS/2026-10-12T164922Z_f0b38c518d57.json",
+     "retrieved_at": "2026-10-12T16:49:22Z",
+     "sha256": "f0b38c518d57a7d93398e9551062566307633f8e58f03df58881ed215b16f888",
+     "size": 1408119,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXCAUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXCHUS": {
+   "pinned": "7d428fd53c05e2a38bacfc12992b7e82d716dd12fd86377ef3a3e9faf21dd19a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXCHUS/2026-10-12T164950Z_7d428fd53c05.json",
+     "retrieved_at": "2026-10-12T16:49:50Z",
+     "sha256": "7d428fd53c05e2a38bacfc12992b7e82d716dd12fd86377ef3a3e9faf21dd19a",
+     "size": 1154987,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXCHUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXINUS": {
+   "pinned": "f759bfaf7c12675b47fc31b1117e7be1b4cd149a372ce2e70aeb7b21501907cd",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXINUS/2026-10-12T165003Z_f759bfaf7c12.json",
+     "retrieved_at": "2026-10-12T16:50:03Z",
+     "sha256": "f759bfaf7c12675b47fc31b1117e7be1b4cd149a372ce2e70aeb7b21501907cd",
+     "size": 1347083,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXINUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXJPUS": {
+   "pinned": "163caa670faafd65b46d109ae2aa29177f191b9851fb7e4e23b6bc1924914378",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXJPUS/2026-10-12T164930Z_163caa670faa.json",
+     "retrieved_at": "2026-10-12T16:49:30Z",
+     "sha256": "163caa670faafd65b46d109ae2aa29177f191b9851fb7e4e23b6bc1924914378",
+     "size": 1411622,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXJPUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXKOUS": {
+   "pinned": "a9290bf2110f9bf3b89eecfb488b809a0850aebd41ae543bcaa077ede88b5eef",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXKOUS/2026-10-12T164948Z_a9290bf2110f.json",
+     "retrieved_at": "2026-10-12T16:49:48Z",
+     "sha256": "a9290bf2110f9bf3b89eecfb488b809a0850aebd41ae543bcaa077ede88b5eef",
+     "size": 1160105,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXKOUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXMXUS": {
+   "pinned": "fdbc60fe38cce4d19148482f0ab582d35d805141c2c37b3f8d7b9fe2d74db318",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXMXUS/2026-10-12T164939Z_fdbc60fe38cc.json",
+     "retrieved_at": "2026-10-12T16:49:39Z",
+     "sha256": "fdbc60fe38cce4d19148482f0ab582d35d805141c2c37b3f8d7b9fe2d74db318",
+     "size": 833182,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXMXUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXNOUS": {
+   "pinned": "c406a7154da6a069e6bdc36d34b134c896a8746241fcf04bcec816f3e93a5167",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXNOUS/2026-10-12T165009Z_c406a7154da6.json",
+     "retrieved_at": "2026-10-12T16:50:09Z",
+     "sha256": "c406a7154da6a069e6bdc36d34b134c896a8746241fcf04bcec816f3e93a5167",
+     "size": 1408911,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXNOUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXSZUS": {
+   "pinned": "6fed1c7327886ea039194ea311d8066c76d28349fe46312a5e641d5cd3f4f151",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXSZUS/2026-10-12T164953Z_6fed1c732788.json",
+     "retrieved_at": "2026-10-12T16:49:53Z",
+     "sha256": "6fed1c7327886ea039194ea311d8066c76d28349fe46312a5e641d5cd3f4f151",
+     "size": 1408070,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXSZUS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXUSAL": {
+   "pinned": "2f1ab2ccb9b1937f9f2a9b808d2323f1c93d32e00447dd83d337e0edf3e5b384",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXUSAL/2026-10-12T164956Z_2f1ab2ccb9b1.json",
+     "retrieved_at": "2026-10-12T16:49:56Z",
+     "sha256": "2f1ab2ccb9b1937f9f2a9b808d2323f1c93d32e00447dd83d337e0edf3e5b384",
+     "size": 1408042,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSAL&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXUSEU": {
+   "pinned": "c5238b2bd122e8ee449dbd7353c1216227cf17f6b36d72df768cdcec95438e90",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXUSEU/2026-10-12T164927Z_c5238b2bd122.json",
+     "retrieved_at": "2026-10-12T16:49:27Z",
+     "sha256": "c5238b2bd122e8ee449dbd7353c1216227cf17f6b36d72df768cdcec95438e90",
+     "size": 700889,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DEXUSUK": {
+   "pinned": "32eb1b88badfb21b5bb172bc0facf5fa61ed8c99a80a5f19aceee5a1cf9f76d9",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DEXUSUK/2026-10-12T164934Z_32eb1b88badf.json",
+     "retrieved_at": "2026-10-12T16:49:34Z",
+     "sha256": "32eb1b88badfb21b5bb172bc0facf5fa61ed8c99a80a5f19aceee5a1cf9f76d9",
+     "size": 1408075,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSUK&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFEDTAR": {
+   "pinned": "32e9d1c3920396821d73dfea3bf2de4f9b6cb42731d47f101af3cad243faec0a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFEDTAR/2026-10-12T164911Z_32e9d1c39203.json",
+     "retrieved_at": "2026-10-12T16:49:11Z",
+     "sha256": "32e9d1c3920396821d73dfea3bf2de4f9b6cb42731d47f101af3cad243faec0a",
+     "size": 902570,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFEDTAR&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFEDTARL": {
+   "pinned": "98beb1e064e543dd097bdab1e9dcbee4af4871bc3df9d5081eaf951aa214386d",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFEDTARL/2026-10-12T164919Z_98beb1e064e5.json",
+     "retrieved_at": "2026-10-12T16:49:19Z",
+     "sha256": "98beb1e064e543dd097bdab1e9dcbee4af4871bc3df9d5081eaf951aa214386d",
+     "size": 618393,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFEDTARL&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFEDTARU": {
+   "pinned": "4164b60f98feee7faba376e5456e17a7395435f4ee6de99ba0d38645130dd2ca",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFEDTARU/2026-10-12T164916Z_4164b60f98fe.json",
+     "retrieved_at": "2026-10-12T16:49:16Z",
+     "sha256": "4164b60f98feee7faba376e5456e17a7395435f4ee6de99ba0d38645130dd2ca",
+     "size": 618607,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFEDTARU&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFF": {
+   "pinned": "35398886dece3eac09b54110cb28417add2dd83f8c54fd8774f52f5d2767cba0",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFF/2026-10-12T164908Z_35398886dece.json",
+     "retrieved_at": "2026-10-12T16:49:08Z",
+     "sha256": "35398886dece3eac09b54110cb28417add2dd83f8c54fd8774f52f5d2767cba0",
+     "size": 2527033,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFF&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFII10": {
+   "pinned": "d02039db9fe4b927d7268b563793f040b31402c5b20449f8fb31cef67efc822b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFII10/2026-10-12T164858Z_d02039db9fe4.json",
+     "retrieved_at": "2026-10-12T16:48:58Z",
+     "sha256": "d02039db9fe4b927d7268b563793f040b31402c5b20449f8fb31cef67efc822b",
+     "size": 589489,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DFII5": {
+   "pinned": "c9394c55d482638c1711fcd010bc7689378aa95bf09b0388079afcf7a5a5db13",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DFII5/2026-10-12T164852Z_c9394c55d482.json",
+     "retrieved_at": "2026-10-12T16:48:52Z",
+     "sha256": "c9394c55d482638c1711fcd010bc7689378aa95bf09b0388079afcf7a5a5db13",
+     "size": 590309,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DFII5&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DGS1": {
+   "pinned": "38bdeb53f33810cd59f1f0295829f304862feb24f2f60538054217d24c541f11",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DGS1/2026-10-12T164838Z_38bdeb53f338.json",
+     "retrieved_at": "2026-10-12T16:48:38Z",
+     "sha256": "38bdeb53f33810cd59f1f0295829f304862feb24f2f60538054217d24c541f11",
+     "size": 1615384,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS1&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DGS10": {
+   "pinned": "1d81d6fa034cd901c41514115ecf9a400af7db4d6612471ab7d470d61213b118",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DGS10/2026-10-12T164849Z_1d81d6fa034c.json",
+     "retrieved_at": "2026-10-12T16:48:49Z",
+     "sha256": "1d81d6fa034cd901c41514115ecf9a400af7db4d6612471ab7d470d61213b118",
+     "size": 1604848,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DGS2": {
+   "pinned": "3697cb6ed360c20ef1907dc2b394ce969c0f2698e9e04b28627655dc6c22bb39",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DGS2/2026-10-12T164841Z_3697cb6ed360.json",
+     "retrieved_at": "2026-10-12T16:48:41Z",
+     "sha256": "3697cb6ed360c20ef1907dc2b394ce969c0f2698e9e04b28627655dc6c22bb39",
+     "size": 1255186,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DGS5": {
+   "pinned": "165b70f2e41dd36cac156b58c875e659375b7e3013d8bee8dfcc31dc48815c18",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DGS5/2026-10-12T164843Z_165b70f2e41d.json",
+     "retrieved_at": "2026-10-12T16:48:43Z",
+     "sha256": "165b70f2e41dd36cac156b58c875e659375b7e3013d8bee8dfcc31dc48815c18",
+     "size": 1604694,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS5&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DHHNGSP": {
+   "pinned": "5cd5c8fd61cd3d097d8657c6bb7b28279b9f005d8dcd708ae08dcb880a500c0f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DHHNGSP/2026-10-12T165022Z_5cd5c8fd61cd.json",
+     "retrieved_at": "2026-10-12T16:50:22Z",
+     "sha256": "5cd5c8fd61cd3d097d8657c6bb7b28279b9f005d8dcd708ae08dcb880a500c0f",
+     "size": 731169,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DHHNGSP&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/DTWEXBGS": {
+   "pinned": "66372546ee8bbef9f079fa57128b3bc9902b194625b092606156dcb2898d3990",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/DTWEXBGS/2026-10-12T220702Z_66372546ee8b.json",
+     "retrieved_at": "2026-10-12T22:07:02Z",
+     "sha256": "66372546ee8bbef9f079fa57128b3bc9902b194625b092606156dcb2898d3990",
+     "size": 532194,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DTWEXBGS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/INDPRO": {
+   "pinned": "2d1005e67eff1e958f34edb8a9e3677cfac471f31907d14842646acc2cdfd485",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/INDPRO/2026-10-12T165041Z_2d1005e67eff.json",
+     "retrieved_at": "2026-10-12T16:50:41Z",
+     "sha256": "2d1005e67eff1e958f34edb8a9e3677cfac471f31907d14842646acc2cdfd485",
+     "size": 126616,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=INDPRO&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/PCEPILFE": {
+   "pinned": "42c6cb92d9f2d56e42a023bb7ebf3d1b75460f7f92f9acb44aa533e43fb296f8",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/PCEPILFE/2026-10-12T165046Z_42c6cb92d9f2.json",
+     "retrieved_at": "2026-10-12T16:50:46Z",
+     "sha256": "42c6cb92d9f2d56e42a023bb7ebf3d1b75460f7f92f9acb44aa533e43fb296f8",
+     "size": 79053,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=PCEPILFE&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/T10YIE": {
+   "pinned": "4807155b87729aa66a1dc4688b9f8e9b37e7245a414c38bedc9e15eb660adfc2",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/T10YIE/2026-10-12T164905Z_4807155b8772.json",
+     "retrieved_at": "2026-10-12T16:49:05Z",
+     "sha256": "4807155b87729aa66a1dc4688b9f8e9b37e7245a414c38bedc9e15eb660adfc2",
+     "size": 588503,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=T10YIE&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/T5YIE": {
+   "pinned": "5794cea86c9cda84e9ad1157ceb06fc1544eb5c287c2d19931b0ac73cee1f7b6",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/T5YIE/2026-10-12T164902Z_5794cea86c9c.json",
+     "retrieved_at": "2026-10-12T16:49:02Z",
+     "sha256": "5794cea86c9cda84e9ad1157ceb06fc1544eb5c287c2d19931b0ac73cee1f7b6",
+     "size": 588550,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=T5YIE&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/UNRATE": {
+   "pinned": "664a9e49209127fc351057d8442bc9a49ef5c7b8b542b5d67b8659f078a946cd",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/UNRATE/2026-10-12T165043Z_664a9e492091.json",
+     "retrieved_at": "2026-10-12T16:50:43Z",
+     "sha256": "664a9e49209127fc351057d8442bc9a49ef5c7b8b542b5d67b8659f078a946cd",
+     "size": 89119,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/observations/VIXCLS": {
+   "pinned": "29b3d6cf20804ff039dd513850eaa7f42db6404de62a566dd9a051f742a685d0",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/observations/VIXCLS/2026-10-12T165025Z_29b3d6cf2080.json",
+     "retrieved_at": "2026-10-12T16:50:25Z",
+     "sha256": "29b3d6cf20804ff039dd513850eaa7f42db6404de62a566dd9a051f742a685d0",
+     "size": 919780,
+     "url": "https://api.stlouisfed.org/fred/series/observations?series_id=VIXCLS&file_type=json&observation_start=1900-01-01&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/BAA10Y": {
+   "pinned": "f5db724da0ee5e590ad2071d89d08ac5387912371ff08227a17e63125917fb92",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/BAA10Y/2026-10-12T165029Z_f5db724da0ee.json",
+     "retrieved_at": "2026-10-12T16:50:29Z",
+     "sha256": "f5db724da0ee5e590ad2071d89d08ac5387912371ff08227a17e63125917fb92",
+     "size": 1746,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=BAA10Y&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/CPIAUCNS": {
+   "pinned": "0912c25f40ac367ed8b3a8d718b5c4f57b8eeaeb170516f74ae58a63b8af6654",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/CPIAUCNS/2026-10-12T165032Z_0912c25f40ac.json",
+     "retrieved_at": "2026-10-12T16:50:32Z",
+     "sha256": "0912c25f40ac367ed8b3a8d718b5c4f57b8eeaeb170516f74ae58a63b8af6654",
+     "size": 735,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=CPIAUCNS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/CPIAUCSL": {
+   "pinned": "31d37987823a53f87076b85036f3aed3061b0e85e0f41240987db9d1e5c43061",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/CPIAUCSL/2026-10-12T165038Z_31d37987823a.json",
+     "retrieved_at": "2026-10-12T16:50:38Z",
+     "sha256": "31d37987823a53f87076b85036f3aed3061b0e85e0f41240987db9d1e5c43061",
+     "size": 3158,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=CPIAUCSL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DCOILBRENTEU": {
+   "pinned": "072131c7b7e95eb9ad4070c4ba2577c3a99b38d7b1a28f811a7708ecf5d24376",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DCOILBRENTEU/2026-10-12T165020Z_072131c7b7e9.json",
+     "retrieved_at": "2026-10-12T16:50:20Z",
+     "sha256": "072131c7b7e95eb9ad4070c4ba2577c3a99b38d7b1a28f811a7708ecf5d24376",
+     "size": 621,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DCOILBRENTEU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DCOILWTICO": {
+   "pinned": "148767dc9fd08fcc8b0a36c175346d20d75788a8bd76f47dee9bdb95a3a36e0c",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DCOILWTICO/2026-10-12T165016Z_148767dc9fd0.json",
+     "retrieved_at": "2026-10-12T16:50:16Z",
+     "sha256": "148767dc9fd08fcc8b0a36c175346d20d75788a8bd76f47dee9bdb95a3a36e0c",
+     "size": 654,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DCOILWTICO&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXBZUS": {
+   "pinned": "0da1d13cedfb19a42333a886a66f97d753008ba89dd8897dd9b86c94b17fca7f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXBZUS/2026-10-12T164944Z_0da1d13cedfb.json",
+     "retrieved_at": "2026-10-12T16:49:44Z",
+     "sha256": "0da1d13cedfb19a42333a886a66f97d753008ba89dd8897dd9b86c94b17fca7f",
+     "size": 767,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXBZUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXCAUS": {
+   "pinned": "c3a3eaf792d31174370395102063e6387db53800ee6605e75eea49a1af819211",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXCAUS/2026-10-12T164923Z_c3a3eaf792d3.json",
+     "retrieved_at": "2026-10-12T16:49:23Z",
+     "sha256": "c3a3eaf792d31174370395102063e6387db53800ee6605e75eea49a1af819211",
+     "size": 764,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXCAUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXCHUS": {
+   "pinned": "962ab928320f68293b7be29fc0f90272840541b8817b2586c7927753e844b88c",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXCHUS/2026-10-12T164951Z_962ab928320f.json",
+     "retrieved_at": "2026-10-12T16:49:51Z",
+     "sha256": "962ab928320f68293b7be29fc0f90272840541b8817b2586c7927753e844b88c",
+     "size": 785,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXCHUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXINUS": {
+   "pinned": "546d56ebb55ad599c76008b329a1aaf7d8c58347bca4948a6256305d39c4876a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXINUS/2026-10-12T165004Z_546d56ebb55a.json",
+     "retrieved_at": "2026-10-12T16:50:04Z",
+     "sha256": "546d56ebb55ad599c76008b329a1aaf7d8c58347bca4948a6256305d39c4876a",
+     "size": 761,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXINUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXJPUS": {
+   "pinned": "cbf32ff89f8225dfb12d55f1e3b41057b5ba473bf8b37335ffc01f1a65a90752",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXJPUS/2026-10-12T164931Z_cbf32ff89f82.json",
+     "retrieved_at": "2026-10-12T16:49:31Z",
+     "sha256": "cbf32ff89f8225dfb12d55f1e3b41057b5ba473bf8b37335ffc01f1a65a90752",
+     "size": 758,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXJPUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXKOUS": {
+   "pinned": "77446aa3c7ecbe7fab74451fe24f5d6dd04e24296388806013fef3d55f05035a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXKOUS/2026-10-12T164948Z_77446aa3c7ec.json",
+     "retrieved_at": "2026-10-12T16:49:48Z",
+     "sha256": "77446aa3c7ecbe7fab74451fe24f5d6dd04e24296388806013fef3d55f05035a",
+     "size": 770,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXKOUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXMXUS": {
+   "pinned": "f33d375d05e4e48cf768cf4be2105572cf48ffcbaa77e423bb0d2c13a3db405a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXMXUS/2026-10-12T164940Z_f33d375d05e4.json",
+     "retrieved_at": "2026-10-12T16:49:40Z",
+     "sha256": "f33d375d05e4e48cf768cf4be2105572cf48ffcbaa77e423bb0d2c13a3db405a",
+     "size": 761,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXMXUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXNOUS": {
+   "pinned": "d69828c8132e0a040e27756e1da4abac0c343bca26a729006122f30f5f5c2e28",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXNOUS/2026-10-12T165010Z_d69828c8132e.json",
+     "retrieved_at": "2026-10-12T16:50:10Z",
+     "sha256": "d69828c8132e0a040e27756e1da4abac0c343bca26a729006122f30f5f5c2e28",
+     "size": 770,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXNOUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXSZUS": {
+   "pinned": "e22e633d0a2d701762e82d2ef3832371a1b30eaca82cd4cc2a172bf3d5fe0a20",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXSZUS/2026-10-12T164954Z_e22e633d0a2d.json",
+     "retrieved_at": "2026-10-12T16:49:54Z",
+     "sha256": "e22e633d0a2d701762e82d2ef3832371a1b30eaca82cd4cc2a172bf3d5fe0a20",
+     "size": 758,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXSZUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXUSAL": {
+   "pinned": "718c5756124f943e61462df439e697204f1149ab193171f40cacc7c38d75a0f5",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXUSAL/2026-10-12T164957Z_718c5756124f.json",
+     "retrieved_at": "2026-10-12T16:49:57Z",
+     "sha256": "718c5756124f943e61462df439e697204f1149ab193171f40cacc7c38d75a0f5",
+     "size": 770,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXUSAL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXUSEU": {
+   "pinned": "37e2ce99b1e25cd81a306ab484f064a998849e1da2f60ce33a5addb118eeb9b0",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXUSEU/2026-10-12T164927Z_37e2ce99b1e2.json",
+     "retrieved_at": "2026-10-12T16:49:27Z",
+     "sha256": "37e2ce99b1e25cd81a306ab484f064a998849e1da2f60ce33a5addb118eeb9b0",
+     "size": 736,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXUSEU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DEXUSUK": {
+   "pinned": "b338a6ce2ef9b949b89ad2d9fc8efda72015d2a449d321a7b02eb72fb44e2698",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DEXUSUK/2026-10-12T164935Z_b338a6ce2ef9.json",
+     "retrieved_at": "2026-10-12T16:49:35Z",
+     "sha256": "b338a6ce2ef9b949b89ad2d9fc8efda72015d2a449d321a7b02eb72fb44e2698",
+     "size": 781,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DEXUSUK&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFEDTAR": {
+   "pinned": "88ee8eb1e4c078a2ee797557f6bd5625702f39eed0b74fa1770468a71174d6fb",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFEDTAR/2026-10-12T164912Z_88ee8eb1e4c0.json",
+     "retrieved_at": "2026-10-12T16:49:12Z",
+     "sha256": "88ee8eb1e4c078a2ee797557f6bd5625702f39eed0b74fa1770468a71174d6fb",
+     "size": 1183,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFEDTAR&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFEDTARL": {
+   "pinned": "600eb91a154618a1326e79c938ed3a886b098dc4fbff8c1024bee8c381ffed43",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFEDTARL/2026-10-12T164920Z_600eb91a1546.json",
+     "retrieved_at": "2026-10-12T16:49:20Z",
+     "sha256": "600eb91a154618a1326e79c938ed3a886b098dc4fbff8c1024bee8c381ffed43",
+     "size": 678,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFEDTARL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFEDTARU": {
+   "pinned": "64a1a8dffecce1a86cf30ca25713e6bc538651a1e80180b5ea23620974c82ac4",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFEDTARU/2026-10-12T164917Z_64a1a8dffecc.json",
+     "retrieved_at": "2026-10-12T16:49:17Z",
+     "sha256": "64a1a8dffecce1a86cf30ca25713e6bc538651a1e80180b5ea23620974c82ac4",
+     "size": 678,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFEDTARU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFF": {
+   "pinned": "ff100bf0e7f2102c23ef5b9b662f9cc116ee19678c8df34644f9c7c9ccef620d",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFF/2026-10-12T164909Z_ff100bf0e7f2.json",
+     "retrieved_at": "2026-10-12T16:49:09Z",
+     "sha256": "ff100bf0e7f2102c23ef5b9b662f9cc116ee19678c8df34644f9c7c9ccef620d",
+     "size": 4435,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFF&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFF/2026-10-12T220557Z_69da3abd0458.json",
+     "retrieved_at": "2026-10-12T22:05:57Z",
+     "sha256": "69da3abd0458a205b8bc96f0eaa54e4c009172ed464ac8d5934ff87465521d40",
+     "size": 4435,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFF&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFII10": {
+   "pinned": "05cfa011b05b72383b392805ba409cc6379c764dd083bbd1899ca3caca21d63b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFII10/2026-10-12T164859Z_05cfa011b05b.json",
+     "retrieved_at": "2026-10-12T16:48:59Z",
+     "sha256": "05cfa011b05b72383b392805ba409cc6379c764dd083bbd1899ca3caca21d63b",
+     "size": 1098,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFII10&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DFII5": {
+   "pinned": "f15afd755a8cc6a03d2cb8927f5f5e9823e2ec467a135f8a5d6a4a4bd1feda4e",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFII5/2026-10-12T164853Z_f15afd755a8c.json",
+     "retrieved_at": "2026-10-12T16:48:53Z",
+     "sha256": "f15afd755a8cc6a03d2cb8927f5f5e9823e2ec467a135f8a5d6a4a4bd1feda4e",
+     "size": 1096,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFII5&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DFII5/2026-10-12T220543Z_bd0d7b7618c3.json",
+     "retrieved_at": "2026-10-12T22:05:43Z",
+     "sha256": "bd0d7b7618c3aead76704b40a33e88837306713493c2932ae35700dc9e55ab75",
+     "size": 1096,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DFII5&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DGS1": {
+   "pinned": "217146090fbefd75e84bc02e96e8b2c922fdaa57e2c4424e44e14e4372446379",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DGS1/2026-10-12T164839Z_217146090fbe.json",
+     "retrieved_at": "2026-10-12T16:48:39Z",
+     "sha256": "217146090fbefd75e84bc02e96e8b2c922fdaa57e2c4424e44e14e4372446379",
+     "size": 1076,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DGS1&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DGS1/2026-10-12T220517Z_d4bbad4c4e24.json",
+     "retrieved_at": "2026-10-12T22:05:17Z",
+     "sha256": "d4bbad4c4e2461500d0890504e92c62ba14a2e1afd4f628fd0d8c1e81a4c700e",
+     "size": 1076,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DGS1&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DGS10": {
+   "pinned": "99f485d71a12a229aca95bc3c276ba11a0eb75af9c919b5e4e86441ecf315cd1",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DGS10/2026-10-12T164850Z_99f485d71a12.json",
+     "retrieved_at": "2026-10-12T16:48:50Z",
+     "sha256": "99f485d71a12a229aca95bc3c276ba11a0eb75af9c919b5e4e86441ecf315cd1",
+     "size": 1054,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DGS10&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DGS2": {
+   "pinned": "607ce860c8aabdda73e65719ca8ff38f26e086007e76943853cfc85a970c89c0",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DGS2/2026-10-12T164842Z_607ce860c8aa.json",
+     "retrieved_at": "2026-10-12T16:48:42Z",
+     "sha256": "607ce860c8aabdda73e65719ca8ff38f26e086007e76943853cfc85a970c89c0",
+     "size": 1076,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DGS2&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DGS5": {
+   "pinned": "94861e61548c00c63d35a214f024de8592d25d56aad01a0cb292c10deb11384a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DGS5/2026-10-12T164844Z_94861e61548c.json",
+     "retrieved_at": "2026-10-12T16:48:44Z",
+     "sha256": "94861e61548c00c63d35a214f024de8592d25d56aad01a0cb292c10deb11384a",
+     "size": 1076,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DGS5&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DHHNGSP": {
+   "pinned": "efe3067b2ded14d0edf062039c1123094586d0c6036277cedda621787b64d53f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DHHNGSP/2026-10-12T165023Z_efe3067b2ded.json",
+     "retrieved_at": "2026-10-12T16:50:23Z",
+     "sha256": "efe3067b2ded14d0edf062039c1123094586d0c6036277cedda621787b64d53f",
+     "size": 623,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DHHNGSP&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/DTWEXBGS": {
+   "pinned": "ce9d27728aa94983ad89a07c2c153704729e18da549eaa98126872670d76b0bc",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/DTWEXBGS/2026-10-12T220703Z_ce9d27728aa9.json",
+     "retrieved_at": "2026-10-12T22:07:03Z",
+     "sha256": "ce9d27728aa94983ad89a07c2c153704729e18da549eaa98126872670d76b0bc",
+     "size": 724,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=DTWEXBGS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/INDPRO": {
+   "pinned": "89fd8a2b0e52bb3be8bae9860f75193f2498404e12cf7cb9332535587993d909",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/INDPRO/2026-10-12T165041Z_89fd8a2b0e52.json",
+     "retrieved_at": "2026-10-12T16:50:41Z",
+     "sha256": "89fd8a2b0e52bb3be8bae9860f75193f2498404e12cf7cb9332535587993d909",
+     "size": 744,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=INDPRO&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/PCEPILFE": {
+   "pinned": "0b4d2b4a48f3900293ed6a2ec1c2e12d9a57ac41d3dcc02487d1cc4b695088a4",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/PCEPILFE/2026-10-12T165047Z_0b4d2b4a48f3.json",
+     "retrieved_at": "2026-10-12T16:50:47Z",
+     "sha256": "0b4d2b4a48f3900293ed6a2ec1c2e12d9a57ac41d3dcc02487d1cc4b695088a4",
+     "size": 2570,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=PCEPILFE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/T10YIE": {
+   "pinned": "1717a1cd33eebd37a80ec554797d63c775c45f7c22abcc0bcf71059eff3765de",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/T10YIE/2026-10-12T164906Z_1717a1cd33ee.json",
+     "retrieved_at": "2026-10-12T16:49:06Z",
+     "sha256": "1717a1cd33eebd37a80ec554797d63c775c45f7c22abcc0bcf71059eff3765de",
+     "size": 1178,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=T10YIE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/T5YIE": {
+   "pinned": "4950344b07305d0ad31fd4ba35a38b0422a32e1dbec9bf109a63694a7f0397ac",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/T5YIE/2026-10-12T164903Z_4950344b0730.json",
+     "retrieved_at": "2026-10-12T16:49:03Z",
+     "sha256": "4950344b07305d0ad31fd4ba35a38b0422a32e1dbec9bf109a63694a7f0397ac",
+     "size": 1169,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=T5YIE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/UNRATE": {
+   "pinned": "d54f8244ff6331dd7cdd23f63b674ce61b11d95a486b61056515bbef729f9b51",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/UNRATE/2026-10-12T165044Z_d54f8244ff63.json",
+     "retrieved_at": "2026-10-12T16:50:44Z",
+     "sha256": "d54f8244ff6331dd7cdd23f63b674ce61b11d95a486b61056515bbef729f9b51",
+     "size": 1036,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=UNRATE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/series/VIXCLS": {
+   "pinned": "950e291a8d07d4ec15e541a2db43685e59d8011fcafccfba0fbd32e2e2529c57",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/series/VIXCLS/2026-10-12T165026Z_950e291a8d07.json",
+     "retrieved_at": "2026-10-12T16:50:26Z",
+     "sha256": "950e291a8d07d4ec15e541a2db43685e59d8011fcafccfba0fbd32e2e2529c57",
+     "size": 657,
+     "url": "https://api.stlouisfed.org/fred/series?series_id=VIXCLS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/BAA10Y": {
+   "pinned": "7808a61f4063f34b766d3d1f2c2aab7857463452c6925bfbf4fffbd97f40b5e3",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/BAA10Y/2026-10-12T165030Z_7808a61f4063.json",
+     "retrieved_at": "2026-10-12T16:50:30Z",
+     "sha256": "7808a61f4063f34b766d3d1f2c2aab7857463452c6925bfbf4fffbd97f40b5e3",
+     "size": 2255,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=BAA10Y&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/BAA10Y/2026-10-12T220734Z_ffcadaac7a1d.json",
+     "retrieved_at": "2026-10-12T22:07:34Z",
+     "sha256": "ffcadaac7a1d58212bb578a4fb5073e8e47f1c05b649653acee3c417a40a34d4",
+     "size": 2255,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=BAA10Y&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/CPIAUCNS": {
+   "pinned": "19e47e0d8256e4ee527ce1a6e863966129c113fc484062470d165472b165d682",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/CPIAUCNS/2026-10-12T165037Z_19e47e0d8256.json",
+     "retrieved_at": "2026-10-12T16:50:37Z",
+     "sha256": "19e47e0d8256e4ee527ce1a6e863966129c113fc484062470d165472b165d682",
+     "size": 1930,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=CPIAUCNS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/CPIAUCSL": {
+   "pinned": "004492e3d94b716612fb1bc3e0aff5fdbd7a62b44b9d217307eda5448f833fd2",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/CPIAUCSL/2026-10-12T165040Z_004492e3d94b.json",
+     "retrieved_at": "2026-10-12T16:50:40Z",
+     "sha256": "004492e3d94b716612fb1bc3e0aff5fdbd7a62b44b9d217307eda5448f833fd2",
+     "size": 2166,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=CPIAUCSL&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/CPIAUCSL/2026-10-12T220740Z_cbd82a685855.json",
+     "retrieved_at": "2026-10-12T22:07:40Z",
+     "sha256": "cbd82a685855ac10c93bb49898caad4d96d568c6473100dfab676e6c8e72154d",
+     "size": 2166,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=CPIAUCSL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DCOILBRENTEU": {
+   "pinned": "f97b59fbe8067c79bc0713e20ade65bb8d7dd8b536be6712c0c6739c89bd30ae",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DCOILBRENTEU/2026-10-12T165021Z_f97b59fbe806.json",
+     "retrieved_at": "2026-10-12T16:50:21Z",
+     "sha256": "f97b59fbe8067c79bc0713e20ade65bb8d7dd8b536be6712c0c6739c89bd30ae",
+     "size": 1425,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DCOILBRENTEU&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DCOILBRENTEU/2026-10-12T220719Z_4896fc87ccef.json",
+     "retrieved_at": "2026-10-12T22:07:19Z",
+     "sha256": "4896fc87ccef40d36014e17eb18ee08212f70a98c787316ebc577a98dbcfdb6a",
+     "size": 1425,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DCOILBRENTEU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DCOILWTICO": {
+   "pinned": "a4df33d74c35c70107659d12055f83e73b5ad2bc63e7307cd208a5e8e420bc9e",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DCOILWTICO/2026-10-12T165017Z_a4df33d74c35.json",
+     "retrieved_at": "2026-10-12T16:50:17Z",
+     "sha256": "a4df33d74c35c70107659d12055f83e73b5ad2bc63e7307cd208a5e8e420bc9e",
+     "size": 1801,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DCOILWTICO&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DCOILWTICO/2026-10-12T220715Z_56332436e6d9.json",
+     "retrieved_at": "2026-10-12T22:07:15Z",
+     "sha256": "56332436e6d9d4da3ed0f9035d7460c3c95f9a60ea82fb04aebd54e8407ed887",
+     "size": 1802,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DCOILWTICO&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXBZUS": {
+   "pinned": "306c57648a45107859189354c8393d048d14e53a93899af183d589e6835a8e81",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXBZUS/2026-10-12T164947Z_306c57648a45.json",
+     "retrieved_at": "2026-10-12T16:49:47Z",
+     "sha256": "306c57648a45107859189354c8393d048d14e53a93899af183d589e6835a8e81",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXBZUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXCAUS": {
+   "pinned": "f43f0b017326678f551ea9d19602a1db874d050a9b595ccc295df68a0392f7a5",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXCAUS/2026-10-12T164926Z_f43f0b017326.json",
+     "retrieved_at": "2026-10-12T16:49:26Z",
+     "sha256": "f43f0b017326678f551ea9d19602a1db874d050a9b595ccc295df68a0392f7a5",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXCAUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXCAUS/2026-10-12T220615Z_92c6032fe0e8.json",
+     "retrieved_at": "2026-10-12T22:06:15Z",
+     "sha256": "92c6032fe0e8dea5ae503b0d9de867f42d3629838d8812624e91d101228b22f2",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXCAUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXCHUS": {
+   "pinned": "8e76c950683a9a4e5b226280aeee4385cc4f7d4913cf855874928f713ba039f7",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXCHUS/2026-10-12T164952Z_8e76c950683a.json",
+     "retrieved_at": "2026-10-12T16:49:52Z",
+     "sha256": "8e76c950683a9a4e5b226280aeee4385cc4f7d4913cf855874928f713ba039f7",
+     "size": 1562,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXCHUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXCHUS/2026-10-12T220651Z_993750b754ed.json",
+     "retrieved_at": "2026-10-12T22:06:51Z",
+     "sha256": "993750b754edd8e8d98ed3122f077cacfde756bb014e4980a99aea1501f722ea",
+     "size": 1562,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXCHUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXINUS": {
+   "pinned": "4f988de9c6f3e43e71c9a0971e80eeef2861c2f0cdf607d49005cdd67c38b899",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXINUS/2026-10-12T165007Z_4f988de9c6f3.json",
+     "retrieved_at": "2026-10-12T16:50:07Z",
+     "sha256": "4f988de9c6f3e43e71c9a0971e80eeef2861c2f0cdf607d49005cdd67c38b899",
+     "size": 1562,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXINUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXINUS/2026-10-12T220701Z_4c6a19a40388.json",
+     "retrieved_at": "2026-10-12T22:07:01Z",
+     "sha256": "4c6a19a40388117e0af6e0041d346ae347b4e81be032f6517a76c3817a28b685",
+     "size": 1562,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXINUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXJPUS": {
+   "pinned": "699aaa83568d53874a1996a14881d0440f86f2711f342f5ddf5f92a9677e1e30",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXJPUS/2026-10-12T164933Z_699aaa83568d.json",
+     "retrieved_at": "2026-10-12T16:49:33Z",
+     "sha256": "699aaa83568d53874a1996a14881d0440f86f2711f342f5ddf5f92a9677e1e30",
+     "size": 1562,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXJPUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXKOUS": {
+   "pinned": "e917e34c72a7ca265c7d2f1e1403e7adb569dcc9fc6dac6bb0a6ec0526f2f651",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXKOUS/2026-10-12T164949Z_e917e34c72a7.json",
+     "retrieved_at": "2026-10-12T16:49:49Z",
+     "sha256": "e917e34c72a7ca265c7d2f1e1403e7adb569dcc9fc6dac6bb0a6ec0526f2f651",
+     "size": 1567,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXKOUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXKOUS/2026-10-12T220646Z_d88add5f2374.json",
+     "retrieved_at": "2026-10-12T22:06:46Z",
+     "sha256": "d88add5f2374f9ed4637ddb3d467a2d55c95eb1d73769d78403b62869b534e1e",
+     "size": 1567,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXKOUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXMXUS": {
+   "pinned": "cad22f7bd8556ec291fb023b34498a62bcc2f61e0a5f1e8cc64a086a3bc43173",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXMXUS/2026-10-12T164942Z_cad22f7bd855.json",
+     "retrieved_at": "2026-10-12T16:49:42Z",
+     "sha256": "cad22f7bd8556ec291fb023b34498a62bcc2f61e0a5f1e8cc64a086a3bc43173",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXMXUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXMXUS/2026-10-12T220634Z_0a8427f3674d.json",
+     "retrieved_at": "2026-10-12T22:06:34Z",
+     "sha256": "0a8427f3674d7ee7cb9a39a55b306073068d0f9759f941d8ecca2a702b5339e7",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXMXUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXNOUS": {
+   "pinned": "8227453af3426b0e7bc0e766782b5e7fe2cc6345c2ead833a132a03fb754bc14",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXNOUS/2026-10-12T165013Z_8227453af342.json",
+     "retrieved_at": "2026-10-12T16:50:13Z",
+     "sha256": "8227453af3426b0e7bc0e766782b5e7fe2cc6345c2ead833a132a03fb754bc14",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXNOUS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXNOUS/2026-10-12T220711Z_126913ae8d0c.json",
+     "retrieved_at": "2026-10-12T22:07:11Z",
+     "sha256": "126913ae8d0c00d348750719a1b3750786fe15a8b3c84190eeec4021c1a14c35",
+     "size": 1563,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXNOUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXSZUS": {
+   "pinned": "42755981a332290d35f50779c654b7a6a604bb859d0871829fbd11291fb7220c",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXSZUS/2026-10-12T164955Z_42755981a332.json",
+     "retrieved_at": "2026-10-12T16:49:55Z",
+     "sha256": "42755981a332290d35f50779c654b7a6a604bb859d0871829fbd11291fb7220c",
+     "size": 1568,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXSZUS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXUSAL": {
+   "pinned": "466b6ba3fa2b45a09b0b0a8702ecb5e5e3ae5b909c9d66a97dfec0277bf48094",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXUSAL/2026-10-12T165000Z_466b6ba3fa2b.json",
+     "retrieved_at": "2026-10-12T16:50:00Z",
+     "sha256": "466b6ba3fa2b45a09b0b0a8702ecb5e5e3ae5b909c9d66a97dfec0277bf48094",
+     "size": 1566,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXUSAL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXUSEU": {
+   "pinned": "8535377032e95be8f1a1e84c279a40c5f43d103a0a1e9fc094b1721f98ed00ea",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXUSEU/2026-10-12T164929Z_8535377032e9.json",
+     "retrieved_at": "2026-10-12T16:49:29Z",
+     "sha256": "8535377032e95be8f1a1e84c279a40c5f43d103a0a1e9fc094b1721f98ed00ea",
+     "size": 1702,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXUSEU&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXUSEU/2026-10-12T220619Z_1e94ba484448.json",
+     "retrieved_at": "2026-10-12T22:06:19Z",
+     "sha256": "1e94ba4844481cf958c4b995b3ffc242069c4157e880dec82ec5e4d3eb0b3e20",
+     "size": 1702,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXUSEU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DEXUSUK": {
+   "pinned": "970683f659660d34fee9f7535bca42edc510f9697ac195e14b4e5f7e5374688b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXUSUK/2026-10-12T164938Z_970683f65966.json",
+     "retrieved_at": "2026-10-12T16:49:38Z",
+     "sha256": "970683f659660d34fee9f7535bca42edc510f9697ac195e14b4e5f7e5374688b",
+     "size": 1571,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXUSUK&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DEXUSUK/2026-10-12T220628Z_654beac9f5d2.json",
+     "retrieved_at": "2026-10-12T22:06:28Z",
+     "sha256": "654beac9f5d2a193afcab8a4b09bcecada98ce0bd4acaa522fda0d6fd06622ce",
+     "size": 1571,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DEXUSUK&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFEDTAR": {
+   "pinned": "96ebbdfc23a2c2140a545a36f74f2a8c2b646ade92c37b47183a1817dfe9893f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFEDTAR/2026-10-12T164916Z_96ebbdfc23a2.json",
+     "retrieved_at": "2026-10-12T16:49:16Z",
+     "sha256": "96ebbdfc23a2c2140a545a36f74f2a8c2b646ade92c37b47183a1817dfe9893f",
+     "size": 1825,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFEDTAR&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFEDTARL": {
+   "pinned": "7c51e855a31b0f952fbae8e58cc1eacbaf8a869e7a0fd8737fe8c434e66beb17",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFEDTARL/2026-10-12T164921Z_7c51e855a31b.json",
+     "retrieved_at": "2026-10-12T16:49:21Z",
+     "sha256": "7c51e855a31b0f952fbae8e58cc1eacbaf8a869e7a0fd8737fe8c434e66beb17",
+     "size": 1569,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFEDTARL&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFEDTARL/2026-10-12T220611Z_04ff612e0b48.json",
+     "retrieved_at": "2026-10-12T22:06:11Z",
+     "sha256": "04ff612e0b48f5cd16e25fbc2dcf53567757c1a13ea8849185ae11eb54caab7e",
+     "size": 1569,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFEDTARL&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFEDTARU": {
+   "pinned": "66ffbfbd5f0b6f5dc9e5a67668e125cf81cc9b5ff5ff5825e8aa9892eade743a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFEDTARU/2026-10-12T164918Z_66ffbfbd5f0b.json",
+     "retrieved_at": "2026-10-12T16:49:18Z",
+     "sha256": "66ffbfbd5f0b6f5dc9e5a67668e125cf81cc9b5ff5ff5825e8aa9892eade743a",
+     "size": 1569,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFEDTARU&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFF": {
+   "pinned": "2f2ea14217972861299a7d62128dbd5cd0788bcb39027d52befc3725ecee8708",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFF/2026-10-12T164910Z_2f2ea1421797.json",
+     "retrieved_at": "2026-10-12T16:49:10Z",
+     "sha256": "2f2ea14217972861299a7d62128dbd5cd0788bcb39027d52befc3725ecee8708",
+     "size": 1567,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFF&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFF/2026-10-12T220558Z_3340d7354b8d.json",
+     "retrieved_at": "2026-10-12T22:05:58Z",
+     "sha256": "3340d7354b8d0354e3e42f4da0c3910eb020a9412b584f8847e8cb97a0272697",
+     "size": 1567,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFF&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFII10": {
+   "pinned": "15b80389c1dcd2e699540086ca6abaf6499f4f56a2f7f6ad38d35efc842510c7",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFII10/2026-10-12T164900Z_15b80389c1dc.json",
+     "retrieved_at": "2026-10-12T16:49:00Z",
+     "sha256": "15b80389c1dcd2e699540086ca6abaf6499f4f56a2f7f6ad38d35efc842510c7",
+     "size": 2199,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFII10&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFII10/2026-10-12T220548Z_685cf039d5e6.json",
+     "retrieved_at": "2026-10-12T22:05:48Z",
+     "sha256": "685cf039d5e6204bb50e4bcdf449c5c88cbcd14cf6970c7180ac7d0a6ca4b7d5",
+     "size": 2199,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFII10&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DFII5": {
+   "pinned": "d1a8859a5b9c4a89046f146adde959b4f2950700eb82ab1bbfdcb1e15503e879",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DFII5/2026-10-12T164857Z_d1a8859a5b9c.json",
+     "retrieved_at": "2026-10-12T16:48:57Z",
+     "sha256": "d1a8859a5b9c4a89046f146adde959b4f2950700eb82ab1bbfdcb1e15503e879",
+     "size": 2201,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DFII5&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DGS1": {
+   "pinned": "2bed3f53d2241a64c50d6a9f2807134c15b8c05a6d7d9654e1fe3ee5e456be90",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS1/2026-10-12T164840Z_2bed3f53d224.json",
+     "retrieved_at": "2026-10-12T16:48:40Z",
+     "sha256": "2bed3f53d2241a64c50d6a9f2807134c15b8c05a6d7d9654e1fe3ee5e456be90",
+     "size": 1803,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS1&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS1/2026-10-12T220523Z_262f9e446280.json",
+     "retrieved_at": "2026-10-12T22:05:23Z",
+     "sha256": "262f9e44628010e30d0bd3de020b1c23544035d4c163668712aa2da576672592",
+     "size": 1803,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS1&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DGS10": {
+   "pinned": "a1a138fae2d71383f1f236d9902acdf09c7a024bcbf2c2b3f9350ded1922d970",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS10/2026-10-12T164851Z_a1a138fae2d7.json",
+     "retrieved_at": "2026-10-12T16:48:51Z",
+     "sha256": "a1a138fae2d71383f1f236d9902acdf09c7a024bcbf2c2b3f9350ded1922d970",
+     "size": 1803,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS10&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS10/2026-10-12T220541Z_c2022aedb925.json",
+     "retrieved_at": "2026-10-12T22:05:41Z",
+     "sha256": "c2022aedb92545bb7ede14e9a56b902589f426ec12828a08b55d2b52246231be",
+     "size": 1803,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS10&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DGS2": {
+   "pinned": "335b46b50659cee90a74cd18c6535693b687718f41fa47f47ffca6a130fec019",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS2/2026-10-12T164842Z_335b46b50659.json",
+     "retrieved_at": "2026-10-12T16:48:42Z",
+     "sha256": "335b46b50659cee90a74cd18c6535693b687718f41fa47f47ffca6a130fec019",
+     "size": 1801,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS2&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS2/2026-10-12T220526Z_d937324969ee.json",
+     "retrieved_at": "2026-10-12T22:05:26Z",
+     "sha256": "d937324969eea6bcc6402470afa558559d8b56085f4265e31e159e2121779c06",
+     "size": 1801,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS2&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DGS5": {
+   "pinned": "452b443e0eb8d439221a8a1762ce94b298ca7c2bc02b6ff7ab892618655c2d25",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS5/2026-10-12T164849Z_452b443e0eb8.json",
+     "retrieved_at": "2026-10-12T16:48:49Z",
+     "sha256": "452b443e0eb8d439221a8a1762ce94b298ca7c2bc02b6ff7ab892618655c2d25",
+     "size": 1805,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS5&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DGS5/2026-10-12T220538Z_be9735c0803a.json",
+     "retrieved_at": "2026-10-12T22:05:38Z",
+     "sha256": "be9735c0803a181b5c35ff581fa5f26deff8c2009021883af7ed10a1fb8a687e",
+     "size": 1805,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DGS5&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DHHNGSP": {
+   "pinned": "f733e52961d0a6524fe76989524c5caa3c9ce399e56592eff62b45abc79ebd2b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DHHNGSP/2026-10-12T165024Z_f733e52961d0.json",
+     "retrieved_at": "2026-10-12T16:50:24Z",
+     "sha256": "f733e52961d0a6524fe76989524c5caa3c9ce399e56592eff62b45abc79ebd2b",
+     "size": 1319,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DHHNGSP&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/DTWEXBGS": {
+   "pinned": "2889428c80b6549bcc3c01b95840bbf33ba62218d9fe3bcf3aad4fbe2f723202",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/DTWEXBGS/2026-10-12T220704Z_2889428c80b6.json",
+     "retrieved_at": "2026-10-12T22:07:04Z",
+     "sha256": "2889428c80b6549bcc3c01b95840bbf33ba62218d9fe3bcf3aad4fbe2f723202",
+     "size": 2041,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=DTWEXBGS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/INDPRO": {
+   "pinned": "d86174e7edda02b2e135e72bf80b4f77da8b1c7d07cd44b943c416a48f734672",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/INDPRO/2026-10-12T165042Z_d86174e7edda.json",
+     "retrieved_at": "2026-10-12T16:50:42Z",
+     "sha256": "d86174e7edda02b2e135e72bf80b4f77da8b1c7d07cd44b943c416a48f734672",
+     "size": 1725,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=INDPRO&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/PCEPILFE": {
+   "pinned": "a2f44413bdbd75693754c5f2a0667613233482f7064e7e15ce080e7f5392248c",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/PCEPILFE/2026-10-12T165049Z_a2f44413bdbd.json",
+     "retrieved_at": "2026-10-12T16:50:49Z",
+     "sha256": "a2f44413bdbd75693754c5f2a0667613233482f7064e7e15ce080e7f5392248c",
+     "size": 2597,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=PCEPILFE&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/PCEPILFE/2026-10-12T220748Z_ee2c36de6f16.json",
+     "retrieved_at": "2026-10-12T22:07:48Z",
+     "sha256": "ee2c36de6f16fd7b70b795484a61db7516c4702977b1e4f1a9ab60b28fa4af5f",
+     "size": 2597,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=PCEPILFE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/T10YIE": {
+   "pinned": "56f1f352244ffa7545dae826ca79aca6a70af273d131b2d502c762f7790ea138",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/T10YIE/2026-10-12T164907Z_56f1f352244f.json",
+     "retrieved_at": "2026-10-12T16:49:07Z",
+     "sha256": "56f1f352244ffa7545dae826ca79aca6a70af273d131b2d502c762f7790ea138",
+     "size": 1657,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=T10YIE&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/T10YIE/2026-10-12T220555Z_8178d22b5ccc.json",
+     "retrieved_at": "2026-10-12T22:05:55Z",
+     "sha256": "8178d22b5cccb80e572231a52ddffec3ff67722487d938889bf25016b27e6543",
+     "size": 1657,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=T10YIE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/T5YIE": {
+   "pinned": "767312757e06042df75470b74fe194eb2f839fa72c2962528b2d181272e84b57",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/T5YIE/2026-10-12T164904Z_767312757e06.json",
+     "retrieved_at": "2026-10-12T16:49:04Z",
+     "sha256": "767312757e06042df75470b74fe194eb2f839fa72c2962528b2d181272e84b57",
+     "size": 1659,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=T5YIE&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/T5YIE/2026-10-12T220553Z_9e0bf82f6092.json",
+     "retrieved_at": "2026-10-12T22:05:53Z",
+     "sha256": "9e0bf82f60928decfe6c0d88508d26c458c76a8d49f94b7fd8af1cb15e2c3b77",
+     "size": 1659,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=T5YIE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/UNRATE": {
+   "pinned": "6e3773f6d50787afc8f41675014857a2ed35a63b2871e351956ce36bdcb59908",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/UNRATE/2026-10-12T165045Z_6e3773f6d507.json",
+     "retrieved_at": "2026-10-12T16:50:45Z",
+     "sha256": "6e3773f6d50787afc8f41675014857a2ed35a63b2871e351956ce36bdcb59908",
+     "size": 1978,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=UNRATE&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "fred/tags/VIXCLS": {
+   "pinned": "1d4ac77570c60b2bdadb302b237cc2a17f46aecd688608bdf1438b80eef45098",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/VIXCLS/2026-10-12T165027Z_1d4ac77570c6.json",
+     "retrieved_at": "2026-10-12T16:50:27Z",
+     "sha256": "1d4ac77570c60b2bdadb302b237cc2a17f46aecd688608bdf1438b80eef45098",
+     "size": 1324,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=VIXCLS&file_type=json&api_key=REDACTED"
+    },
+    {
+     "content_type": "application/json; charset=UTF-8",
+     "path": "data/raw/fred/tags/VIXCLS/2026-10-12T220728Z_b2f37090063b.json",
+     "retrieved_at": "2026-10-12T22:07:28Z",
+     "sha256": "b2f37090063bf7de8d1a567cc16ed6f7a58f41f9d79ec5c9c064699e5c52b4bc",
+     "size": 1324,
+     "url": "https://api.stlouisfed.org/fred/series/tags?series_id=VIXCLS&file_type=json&api_key=REDACTED"
+    }
+   ]
+  },
+  "iacoviello/gpr_daily": {
+   "pinned": "d1226e6f1b81ffc64dbef8f2176dd92f0ef4ffa2e7a4d1bb4deb0e13e5ccc568",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.ms-excel",
+     "path": "data/raw/iacoviello/gpr_daily/2026-10-12T153635Z_d1226e6f1b81.xls",
+     "retrieved_at": "2026-10-12T15:36:35Z",
+     "sha256": "d1226e6f1b81ffc64dbef8f2176dd92f0ef4ffa2e7a4d1bb4deb0e13e5ccc568",
+     "size": 3270144,
+     "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls"
+    }
+   ]
+  },
+  "iacoviello/gpr_monthly": {
+   "pinned": "97af839913606a4bbf4315130b3b1d08d25e37398110c3d2207dc1179f9ff0eb",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.ms-excel",
+     "path": "data/raw/iacoviello/gpr_monthly/2026-10-12T153636Z_97af83991360.xls",
+     "retrieved_at": "2026-10-12T15:36:36Z",
+     "sha256": "97af839913606a4bbf4315130b3b1d08d25e37398110c3d2207dc1179f9ff0eb",
+     "size": 2716160,
+     "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls"
+    }
+   ]
+  },
+  "iacoviello/tpu": {
+   "pinned": "f4955e58da05ba5b4ab83e97ab413f93b28f7419f4d7eeb41748bc4909812bd2",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "path": "data/raw/iacoviello/tpu/2026-10-12T153636Z_f4955e58da05.xlsx",
+     "retrieved_at": "2026-10-12T15:36:36Z",
+     "sha256": "f4955e58da05ba5b4ab83e97ab413f93b28f7419f4d7eeb41748bc4909812bd2",
+     "size": 296049,
+     "url": "https://www.matteoiacoviello.com/tpu_files/tpu_web_latest.xlsx"
+    }
+   ]
+  },
+  "jk_ecb/shocks_d": {
+   "pinned": "2327230c45a97c8733ccefba45de354d6e37965c553983ea5ac98badfce413e8",
+   "retrievals": [
+    {
+     "content_type": "text/plain; charset=utf-8",
+     "path": "data/raw/jk_ecb/shocks_d/2026-10-12T153638Z_2327230c45a9.csv",
+     "retrieved_at": "2026-10-12T15:36:38Z",
+     "sha256": "2327230c45a97c8733ccefba45de354d6e37965c553983ea5ac98badfce413e8",
+     "size": 24416,
+     "url": "https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_ecb/f7ffc821b0ade71dd38539e4044e25368dfb4dc1/shocks_ecb_mpd_me_d.csv"
+    }
+   ]
+  },
+  "jk_ecb/shocks_m": {
+   "pinned": "89c5b2ec39509057b3c71f44218424fc8d15d4041b16f31c96613f8fe0965534",
+   "retrievals": [
+    {
+     "content_type": "text/plain; charset=utf-8",
+     "path": "data/raw/jk_ecb/shocks_m/2026-10-12T153639Z_89c5b2ec3950.csv",
+     "retrieved_at": "2026-10-12T15:36:39Z",
+     "sha256": "89c5b2ec39509057b3c71f44218424fc8d15d4041b16f31c96613f8fe0965534",
+     "size": 21768,
+     "url": "https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_ecb/f7ffc821b0ade71dd38539e4044e25368dfb4dc1/shocks_ecb_mpd_me_m.csv"
+    }
+   ]
+  },
+  "jk_fed/shocks_m": {
+   "pinned": "61f98ad4a10b27923abf8da39d6466351189fb922a3bbc4f798a0052615b4c86",
+   "retrievals": [
+    {
+     "content_type": "text/plain; charset=utf-8",
+     "path": "data/raw/jk_fed/shocks_m/2026-10-12T153637Z_61f98ad4a10b.csv",
+     "retrieved_at": "2026-10-12T15:36:37Z",
+     "sha256": "61f98ad4a10b27923abf8da39d6466351189fb922a3bbc4f798a0052615b4c86",
+     "size": 22470,
+     "url": "https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_fed/f788aef7d573f87f28b70ffc3763e73c4886a53f/shocks_fed_jk_m.csv"
+    }
+   ]
+  },
+  "jk_fed/shocks_t": {
+   "pinned": "c5dda24c4f359722bc56cce99df9fa80f00f4b420941d2d5502073a3c4eeef01",
+   "retrievals": [
+    {
+     "content_type": "text/plain; charset=utf-8",
+     "path": "data/raw/jk_fed/shocks_t/2026-10-12T153636Z_c5dda24c4f35.csv",
+     "retrieved_at": "2026-10-12T15:36:36Z",
+     "sha256": "c5dda24c4f359722bc56cce99df9fa80f00f4b420941d2d5502073a3c4eeef01",
+     "size": 24721,
+     "url": "https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_fed/f788aef7d573f87f28b70ffc3763e73c4886a53f/shocks_fed_jk_t.csv"
+    }
+   ]
+  },
+  "jk_fed/surprises": {
+   "pinned": "785cb0ac6e50df1779820dffdaf399c312510e44d2b547fabb3925ed9a443300",
+   "retrievals": [
+    {
+     "content_type": "text/plain; charset=utf-8",
+     "path": "data/raw/jk_fed/surprises/2026-10-12T153638Z_785cb0ac6e50.csv",
+     "retrieved_at": "2026-10-12T15:36:38Z",
+     "sha256": "785cb0ac6e50df1779820dffdaf399c312510e44d2b547fabb3925ed9a443300",
+     "size": 69885,
+     "url": "https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_fed/f788aef7d573f87f28b70ffc3763e73c4886a53f/source_data/fomc_surprises_jk.csv"
+    }
+   ]
+  },
+  "kaenzig/oil_supply_news": {
+   "pinned": "8aa80042f84071ea310b3c2f604b177aed57ee7575e6a18aed5b8ad52ec353de",
+   "retrievals": [
+    {
+     "content_type": "application/octet-stream",
+     "path": "data/raw/kaenzig/oil_supply_news/2026-10-12T153639Z_8aa80042f840.xlsx",
+     "retrieved_at": "2026-10-12T15:36:39Z",
+     "sha256": "8aa80042f84071ea310b3c2f604b177aed57ee7575e6a18aed5b8ad52ec353de",
+     "size": 110802,
+     "url": "https://raw.githubusercontent.com/dkaenzig/oilsupplynews/3496b6e848ba760d4be25289fc68c1e989998790/oilSupplyNewsShocks_2025M12.xlsx"
+    }
+   ]
+  },
+  "nasdaq/ENOR": {
+   "pinned": "d4ebd31394da2d688dbe30d335eaddb4f1c1b8fed2f28155b889a1bb6873172f",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/ENOR/2026-10-12T153705Z_d4ebd31394da.json",
+     "retrieved_at": "2026-10-12T15:37:05Z",
+     "sha256": "d4ebd31394da2d688dbe30d335eaddb4f1c1b8fed2f28155b889a1bb6873172f",
+     "size": 254205,
+     "url": "https://api.nasdaq.com/api/quote/ENOR/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWA": {
+   "pinned": "db44dd98ca2c8fe19f3673d32c248d8851bc3ce52dc2576c82055d1289a6d500",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWA/2026-10-12T153707Z_db44dd98ca2c.json",
+     "retrieved_at": "2026-10-12T15:37:07Z",
+     "sha256": "db44dd98ca2c8fe19f3673d32c248d8851bc3ce52dc2576c82055d1289a6d500",
+     "size": 260066,
+     "url": "https://api.nasdaq.com/api/quote/EWA/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWC": {
+   "pinned": "d881ecfb0b385753604afe35b6b1dca9839b5b53611d54cc741b18fd5cd1f33b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWC/2026-10-12T153650Z_d881ecfb0b38.json",
+     "retrieved_at": "2026-10-12T15:36:50Z",
+     "sha256": "d881ecfb0b385753604afe35b6b1dca9839b5b53611d54cc741b18fd5cd1f33b",
+     "size": 259769,
+     "url": "https://api.nasdaq.com/api/quote/EWC/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWG": {
+   "pinned": "0444d861b9492c43975cfc656e8042ce2c4ba9d862cdd4c18d6e7aacf315afd9",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWG/2026-10-12T153654Z_0444d861b949.json",
+     "retrieved_at": "2026-10-12T15:36:54Z",
+     "sha256": "0444d861b9492c43975cfc656e8042ce2c4ba9d862cdd4c18d6e7aacf315afd9",
+     "size": 259770,
+     "url": "https://api.nasdaq.com/api/quote/EWG/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWI": {
+   "pinned": "982f3822b0c9a7bad519a52979594d05e891199d7afe99cf5a02c3adc830a095",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWI/2026-10-12T153658Z_982f3822b0c9.json",
+     "retrieved_at": "2026-10-12T15:36:58Z",
+     "sha256": "982f3822b0c9a7bad519a52979594d05e891199d7afe99cf5a02c3adc830a095",
+     "size": 255825,
+     "url": "https://api.nasdaq.com/api/quote/EWI/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWJ": {
+   "pinned": "82737af8af6b8652f01468431f2e0d1c245fb3623fae1b314da9e15bce1220dd",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWJ/2026-10-12T153659Z_82737af8af6b.json",
+     "retrieved_at": "2026-10-12T15:36:59Z",
+     "sha256": "82737af8af6b8652f01468431f2e0d1c245fb3623fae1b314da9e15bce1220dd",
+     "size": 260462,
+     "url": "https://api.nasdaq.com/api/quote/EWJ/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWQ": {
+   "pinned": "0b75a5bee51a0e2359487b30437a43f8aee122782a7dac5950df037286d92178",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWQ/2026-10-12T153656Z_0b75a5bee51a.json",
+     "retrieved_at": "2026-10-12T15:36:56Z",
+     "sha256": "0b75a5bee51a0e2359487b30437a43f8aee122782a7dac5950df037286d92178",
+     "size": 255748,
+     "url": "https://api.nasdaq.com/api/quote/EWQ/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWU": {
+   "pinned": "659789f3e0b597c831832e4bf352b5fe1ceed899923cb0d38da609325d92e4e8",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWU/2026-10-12T153652Z_659789f3e0b5.json",
+     "retrieved_at": "2026-10-12T15:36:52Z",
+     "sha256": "659789f3e0b597c831832e4bf352b5fe1ceed899923cb0d38da609325d92e4e8",
+     "size": 259664,
+     "url": "https://api.nasdaq.com/api/quote/EWU/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWW": {
+   "pinned": "a2300e9cf2938271fcc3febd8ea8c5826df6adf8cdbfb2c158977a49a7618e1b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWW/2026-10-12T153703Z_a2300e9cf293.json",
+     "retrieved_at": "2026-10-12T15:37:03Z",
+     "sha256": "a2300e9cf2938271fcc3febd8ea8c5826df6adf8cdbfb2c158977a49a7618e1b",
+     "size": 259190,
+     "url": "https://api.nasdaq.com/api/quote/EWW/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWY": {
+   "pinned": "f841db0081d18d81f09ee36b78199a9405a40f001031c5d05b55e513331ddd76",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWY/2026-10-12T153701Z_f841db0081d1.json",
+     "retrieved_at": "2026-10-12T15:37:01Z",
+     "sha256": "f841db0081d18d81f09ee36b78199a9405a40f001031c5d05b55e513331ddd76",
+     "size": 260540,
+     "url": "https://api.nasdaq.com/api/quote/EWY/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/EWZ": {
+   "pinned": "25e520cf7ca530d6b2abe61bb1685b947dac3954ed7140b2ff5304649dab45c4",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/EWZ/2026-10-12T153709Z_25e520cf7ca5.json",
+     "retrieved_at": "2026-10-12T15:37:09Z",
+     "sha256": "25e520cf7ca530d6b2abe61bb1685b947dac3954ed7140b2ff5304649dab45c4",
+     "size": 262435,
+     "url": "https://api.nasdaq.com/api/quote/EWZ/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/FXI": {
+   "pinned": "1bdc34cb8034302ade93341e3edd713b7cb2488ca2e3979e2b5166a74aa0810a",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/FXI/2026-10-12T153711Z_1bdc34cb8034.json",
+     "retrieved_at": "2026-10-12T15:37:11Z",
+     "sha256": "1bdc34cb8034302ade93341e3edd713b7cb2488ca2e3979e2b5166a74aa0810a",
+     "size": 262235,
+     "url": "https://api.nasdaq.com/api/quote/FXI/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/INDA": {
+   "pinned": "d72e0406281d39c00059d008998c519e4698eb503c40aa372c607e71fb65e5df",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/INDA/2026-10-12T153713Z_d72e0406281d.json",
+     "retrieved_at": "2026-10-12T15:37:13Z",
+     "sha256": "d72e0406281d39c00059d008998c519e4698eb503c40aa372c607e71fb65e5df",
+     "size": 259948,
+     "url": "https://api.nasdaq.com/api/quote/INDA/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/SPY": {
+   "pinned": "816c2b3011d279426876c065c74ab48c1b2262dc7035c99b99c224b0b4ff1bdf",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/SPY/2026-10-12T153644Z_816c2b3011d2.json",
+     "retrieved_at": "2026-10-12T15:36:44Z",
+     "sha256": "816c2b3011d279426876c065c74ab48c1b2262dc7035c99b99c224b0b4ff1bdf",
+     "size": 272419,
+     "url": "https://api.nasdaq.com/api/quote/SPY/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/XLE": {
+   "pinned": "2cd43a546962d32b2146cb83e69c24ae752147aca061c7147ea871fb0d9a07cf",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/XLE/2026-10-12T153646Z_2cd43a546962.json",
+     "retrieved_at": "2026-10-12T15:36:46Z",
+     "sha256": "2cd43a546962d32b2146cb83e69c24ae752147aca061c7147ea871fb0d9a07cf",
+     "size": 266970,
+     "url": "https://api.nasdaq.com/api/quote/XLE/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "nasdaq/XLF": {
+   "pinned": "6f702ad581cb1f74085d00b326007b9ad977fd53ad6be033ebe99471a378a69d",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/nasdaq/XLF/2026-10-12T153648Z_6f702ad581cb.json",
+     "retrieved_at": "2026-10-12T15:36:48Z",
+     "sha256": "6f702ad581cb1f74085d00b326007b9ad977fd53ad6be033ebe99471a378a69d",
+     "size": 262521,
+     "url": "https://api.nasdaq.com/api/quote/XLF/historical?assetclass=etf&fromdate=2016-01-01&todate=2026-09-30&limit=9999"
+    }
+   ]
+  },
+  "oecd/DSD_KEI@DF_KEI/PRVM.IX.BTE.Y._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR": {
+   "pinned": "844e36a07459a1d48ab50c998e00b3947c84ed42b222f60575e327913aa31e8b",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.sdmx.data+csv; labels=name; version=2; charset=utf-8",
+     "path": "data/raw/oecd/DSD_KEI@DF_KEI/PRVM.IX.BTE.Y._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR/2026-10-12T160748Z_844e36a07459.csv",
+     "retrieved_at": "2026-10-12T16:07:48Z",
+     "sha256": "844e36a07459a1d48ab50c998e00b3947c84ed42b222f60575e327913aa31e8b",
+     "size": 2251700,
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR.M.PRVM.IX.BTE.Y._Z?startPeriod=1950-01&format=csvfilewithlabels"
+    }
+   ]
+  },
+  "oecd/DSD_KEI@DF_KEI/UNEMP.PT_LF._T.Y._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS": {
+   "pinned": "0e5083df8be80680a7dcfcf5b1d53907e5f40955eafeeb00e47e7a7f7c9e7b3a",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.sdmx.data+csv; version=2; labels=name; charset=utf-8",
+     "path": "data/raw/oecd/DSD_KEI@DF_KEI/UNEMP.PT_LF._T.Y._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS/2026-10-12T160745Z_0e5083df8be8.csv",
+     "retrieved_at": "2026-10-12T16:07:45Z",
+     "sha256": "0e5083df8be80680a7dcfcf5b1d53907e5f40955eafeeb00e47e7a7f7c9e7b3a",
+     "size": 1833304,
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS.M.UNEMP.PT_LF._T.Y._Z?startPeriod=1950-01&format=csvfilewithlabels"
+    }
+   ]
+  },
+  "oecd/DSD_PRICES@DF_PRICES_ALL/N.CPI.IX._T.N._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS": {
+   "pinned": "d8dc5528f1b42149324678fc52ab8ec6002eee011229a9c318b8f19731e7ec59",
+   "retrievals": [
+    {
+     "content_type": "application/vnd.sdmx.data+csv; version=2; labels=name; charset=utf-8",
+     "path": "data/raw/oecd/DSD_PRICES@DF_PRICES_ALL/N.CPI.IX._T.N._Z/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS/2026-10-12T160751Z_d8dc5528f1b4.csv",
+     "retrieved_at": "2026-10-12T16:07:51Z",
+     "sha256": "d8dc5528f1b42149324678fc52ab8ec6002eee011229a9c318b8f19731e7ec59",
+     "size": 2509349,
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/USA+CAN+GBR+DEU+FRA+ITA+JPN+KOR+MEX+NOR+AUS.M.N.CPI.IX._T.N._Z?startPeriod=1950-01&format=csvfilewithlabels"
+    }
+   ]
+  },
+  "statcan/v2062815": {
+   "pinned": "b0dddbd43adc8a107e6a19ba25d1386230f74becc8f054d9bef67e48118d05aa",
+   "retrievals": [
+    {
+     "content_type": "application/json",
+     "path": "data/raw/statcan/v2062815/2026-10-12T153620Z_b0dddbd43adc.json",
+     "retrieved_at": "2026-10-12T15:36:20Z",
+     "sha256": "b0dddbd43adc8a107e6a19ba25d1386230f74becc8f054d9bef67e48118d05aa",
+     "size": 138488,
+     "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%222062815%22&startRefPeriod=1900-01-01&endReferencePeriod=2100-01-01"
+    }
+   ]
+  },
+  "statcan/v41690914": {
+   "pinned": "baa240ade1190530372f756b956a061388cb74c28a0d1d24380140ed9ac1cc3f",
+   "retrievals": [
+    {
+     "content_type": "application/json",
+     "path": "data/raw/statcan/v41690914/2026-10-12T153619Z_baa240ade119.json",
+     "retrieved_at": "2026-10-12T15:36:19Z",
+     "sha256": "baa240ade1190530372f756b956a061388cb74c28a0d1d24380140ed9ac1cc3f",
+     "size": 95290,
+     "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690914%22&startRefPeriod=1900-01-01&endReferencePeriod=2100-01-01"
+    }
+   ]
+  },
+  "statcan/v41690973": {
+   "pinned": "7ab2eca8bdfb9e6e25a195f2cb5b87b741bc6aeb322fe15a0a365f4c26fb5846",
+   "retrievals": [
+    {
+     "content_type": "application/json",
+     "path": "data/raw/statcan/v41690973/2026-10-12T153618Z_7ab2eca8bdfb.json",
+     "retrieved_at": "2026-10-12T15:36:18Z",
+     "sha256": "7ab2eca8bdfb9e6e25a195f2cb5b87b741bc6aeb322fe15a0a365f4c26fb5846",
+     "size": 308320,
+     "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=1900-01-01&endReferencePeriod=2100-01-01"
+    }
+   ]
+  },
+  "statcan/v65201210": {
+   "pinned": "92c6d11e9f053b74f196b70bd43bb2681888181bf678e3a05c057fb6d3353142",
+   "retrievals": [
+    {
+     "content_type": "application/json",
+     "path": "data/raw/statcan/v65201210/2026-10-12T153621Z_92c6d11e9f05.json",
+     "retrieved_at": "2026-10-12T15:36:21Z",
+     "sha256": "92c6d11e9f053b74f196b70bd43bb2681888181bf678e3a05c057fb6d3353142",
+     "size": 82867,
+     "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2265201210%22&startRefPeriod=1900-01-01&endReferencePeriod=2100-01-01"
+    }
+   ]
+  },
+  "valet/AVG.INTWO": {
+   "pinned": "01727b296f6deb5a9b040d817e1e490ce019b117f6c9e03a6a2dfa7fed8815bc",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/AVG.INTWO/2026-10-12T153530Z_01727b296f6d.json",
+     "retrieved_at": "2026-10-12T15:35:30Z",
+     "sha256": "01727b296f6deb5a9b040d817e1e490ce019b117f6c9e03a6a2dfa7fed8815bc",
+     "size": 896473,
+     "url": "https://www.bankofcanada.ca/valet/observations/AVG.INTWO/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/BD.CDN.10YR.DQ.YLD": {
+   "pinned": "fd43f53858d50f2734370f1c6e9af1fc8d86519ec494c6ec95f97c26801533c9",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/BD.CDN.10YR.DQ.YLD/2026-10-12T153528Z_fd43f53858d5.json",
+     "retrieved_at": "2026-10-12T15:35:28Z",
+     "sha256": "fd43f53858d50f2734370f1c6e9af1fc8d86519ec494c6ec95f97c26801533c9",
+     "size": 838314,
+     "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/BD.CDN.2YR.DQ.YLD": {
+   "pinned": "463f863041785717c704ec6f86a8557c7af4739479b47e53900ccfcebac7e7ef",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/BD.CDN.2YR.DQ.YLD/2026-10-12T153524Z_463f86304178.json",
+     "retrieved_at": "2026-10-12T15:35:24Z",
+     "sha256": "463f863041785717c704ec6f86a8557c7af4739479b47e53900ccfcebac7e7ef",
+     "size": 831697,
+     "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/BD.CDN.3YR.DQ.YLD": {
+   "pinned": "4d5abaf4ab1e29def2df52452513dddc890de3230291fa68cebfb9a0f25efeac",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/BD.CDN.3YR.DQ.YLD/2026-10-12T153526Z_4d5abaf4ab1e.json",
+     "retrieved_at": "2026-10-12T15:35:26Z",
+     "sha256": "4d5abaf4ab1e29def2df52452513dddc890de3230291fa68cebfb9a0f25efeac",
+     "size": 831739,
+     "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.3YR.DQ.YLD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/BD.CDN.5YR.DQ.YLD": {
+   "pinned": "4fbf328091917c3436c84eb10d3562fd9521060254919a85caf656b57f9628c6",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/BD.CDN.5YR.DQ.YLD/2026-10-12T153527Z_4fbf32809191.json",
+     "retrieved_at": "2026-10-12T15:35:27Z",
+     "sha256": "4fbf328091917c3436c84eb10d3562fd9521060254919a85caf656b57f9628c6",
+     "size": 831681,
+     "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.5YR.DQ.YLD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/BD.CDN.LONG.DQ.YLD": {
+   "pinned": "ec07fb22aa1237ec4e7e3286128f5b7a02915883cbd6a51fda46f823b778fa9b",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/BD.CDN.LONG.DQ.YLD/2026-10-12T153529Z_ec07fb22aa12.json",
+     "retrieved_at": "2026-10-12T15:35:29Z",
+     "sha256": "ec07fb22aa1237ec4e7e3286128f5b7a02915883cbd6a51fda46f823b778fa9b",
+     "size": 838191,
+     "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.LONG.DQ.YLD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/CBC20210": {
+   "pinned": "7f5a68d3ead1dfa06f8231b9c6c451803441262d97f11332df0783d5bef868bc",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/CBC20210/2026-10-12T153532Z_7f5a68d3ead1.json",
+     "retrieved_at": "2026-10-12T15:35:32Z",
+     "sha256": "7f5a68d3ead1dfa06f8231b9c6c451803441262d97f11332df0783d5bef868bc",
+     "size": 805796,
+     "url": "https://www.bankofcanada.ca/valet/observations/CBC20210/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/FXUSDCAD": {
+   "pinned": "3d73bf3f0553dce7fd9475df3f4efd6a3dd5f06d28d9f693fc30423ed4586524",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/FXUSDCAD/2026-10-12T153534Z_3d73bf3f0553.json",
+     "retrieved_at": "2026-10-12T15:35:34Z",
+     "sha256": "3d73bf3f0553dce7fd9475df3f4efd6a3dd5f06d28d9f693fc30423ed4586524",
+     "size": 297829,
+     "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "valet/TB.CDN.90D.MID": {
+   "pinned": "86a008afe6d1e2327fdf8a97205c9e327f1b55e2945cc001cb6189c57e90d4eb",
+   "retrievals": [
+    {
+     "content_type": "application/json; charset=utf-8",
+     "path": "data/raw/valet/TB.CDN.90D.MID/2026-10-12T153533Z_86a008afe6d1.json",
+     "retrieved_at": "2026-10-12T15:35:33Z",
+     "sha256": "86a008afe6d1e2327fdf8a97205c9e327f1b55e2945cc001cb6189c57e90d4eb",
+     "size": 812377,
+     "url": "https://www.bankofcanada.ca/valet/observations/TB.CDN.90D.MID/json?start_date=1900-01-01"
+    }
+   ]
+  },
+  "worldbank/EG.IMP.CONS.ZS/AUS+BRA+CAN+CHN+DEU+FRA+GBR+IND+ITA+JPN+KOR+MEX+NOR+USA": {
+   "pinned": "be2bd64bd8863e21f27324cff0513376d1e85b86cf03f0d2652044c6c2b8a691",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/worldbank/EG.IMP.CONS.ZS/AUS+BRA+CAN+CHN+DEU+FRA+GBR+IND+ITA+JPN+KOR+MEX+NOR+USA/2026-10-12T160752Z_be2bd64bd886.json",
+     "retrieved_at": "2026-10-12T16:07:52Z",
+     "sha256": "be2bd64bd8863e21f27324cff0513376d1e85b86cf03f0d2652044c6c2b8a691",
+     "size": 205155,
+     "url": "https://api.worldbank.org/v2/country/AUS;BRA;CAN;CHN;DEU;FRA;GBR;IND;ITA;JPN;KOR;MEX;NOR;USA/indicator/EG.IMP.CONS.ZS?format=json&per_page=20000&date=1960%3A2030"
+    }
+   ]
+  },
+  "worldbank/TX.VAL.FUEL.ZS.UN/AUS+BRA+CAN+CHN+DEU+FRA+GBR+IND+ITA+JPN+KOR+MEX+NOR+USA": {
+   "pinned": "fb6995a046229d51b3fee17cd98170e32e1ee99cfcc5d2c63f0d88b04721c94d",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/worldbank/TX.VAL.FUEL.ZS.UN/AUS+BRA+CAN+CHN+DEU+FRA+GBR+IND+ITA+JPN+KOR+MEX+NOR+USA/2026-10-12T160752Z_fb6995a04622.json",
+     "retrieved_at": "2026-10-12T16:07:52Z",
+     "sha256": "fb6995a046229d51b3fee17cd98170e32e1ee99cfcc5d2c63f0d88b04721c94d",
+     "size": 214108,
+     "url": "https://api.worldbank.org/v2/country/AUS;BRA;CAN;CHN;DEU;FRA;GBR;IND;ITA;JPN;KOR;MEX;NOR;USA/indicator/TX.VAL.FUEL.ZS.UN?format=json&per_page=20000&date=1960%3A2030"
+    }
+   ]
+  },
+  "yahoo/BMO.TO": {
+   "pinned": "3972f2c582f865d4710b997837d9b28c91887e6ca69f35d3edfa337ab964e9c3",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/BMO.TO/2026-10-12T153541Z_3972f2c582f8.json",
+     "retrieved_at": "2026-10-12T15:35:41Z",
+     "sha256": "3972f2c582f865d4710b997837d9b28c91887e6ca69f35d3edfa337ab964e9c3",
+     "size": 828474,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/BMO.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/BNS.TO": {
+   "pinned": "3a1e3c20fbf1e6eb329fec095ad4730ee425fe09b693cdc905b3a21b01cbda1b",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/BNS.TO/2026-10-12T153540Z_3a1e3c20fbf1.json",
+     "retrieved_at": "2026-10-12T15:35:40Z",
+     "sha256": "3a1e3c20fbf1e6eb329fec095ad4730ee425fe09b693cdc905b3a21b01cbda1b",
+     "size": 831283,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/BNS.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/CM.TO": {
+   "pinned": "fcf23d1f72d4adb4522278d4a5bef46d0f70b8b43ad8dcb6da8d9d40e880d5c4",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/CM.TO/2026-10-12T153543Z_fcf23d1f72d4.json",
+     "retrieved_at": "2026-10-12T15:35:43Z",
+     "sha256": "fcf23d1f72d4adb4522278d4a5bef46d0f70b8b43ad8dcb6da8d9d40e880d5c4",
+     "size": 834809,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/CM.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/ENOR": {
+   "pinned": "9387e4ba6d0110657e142429bce53b37670dacf5ec0ad8f78c6b75bfaa543cc1",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/ENOR/2026-10-12T153611Z_9387e4ba6d01.json",
+     "retrieved_at": "2026-10-12T15:36:11Z",
+     "sha256": "9387e4ba6d0110657e142429bce53b37670dacf5ec0ad8f78c6b75bfaa543cc1",
+     "size": 398852,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/ENOR?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWA": {
+   "pinned": "3d500ac5def8ac6bbe158913b5ded1aee63b4ce45abed493e4ead8ee0c474f4c",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWA/2026-10-12T153613Z_3d500ac5def8.json",
+     "retrieved_at": "2026-10-12T15:36:13Z",
+     "sha256": "3d500ac5def8ac6bbe158913b5ded1aee63b4ce45abed493e4ead8ee0c474f4c",
+     "size": 780754,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWA?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWC": {
+   "pinned": "b75c548a30f9a9cddfb4444422c28def3e2ea6bd1d98c4d96154966df29635d8",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWC/2026-10-12T153557Z_b75c548a30f9.json",
+     "retrieved_at": "2026-10-12T15:35:57Z",
+     "sha256": "b75c548a30f9a9cddfb4444422c28def3e2ea6bd1d98c4d96154966df29635d8",
+     "size": 777949,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWC?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWG": {
+   "pinned": "210437ad6129ba3c2cd17b3f2948476bae10db5b09ff6db101e2aec6215c9b1c",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWG/2026-10-12T153601Z_210437ad6129.json",
+     "retrieved_at": "2026-10-12T15:36:01Z",
+     "sha256": "210437ad6129ba3c2cd17b3f2948476bae10db5b09ff6db101e2aec6215c9b1c",
+     "size": 784015,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWG?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWI": {
+   "pinned": "b943532bc9a98f4ce8693a6aa940b7d49fbb9a8fed0e1c5a40485b211ee82b8b",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWI/2026-10-12T153604Z_b943532bc9a9.json",
+     "retrieved_at": "2026-10-12T15:36:04Z",
+     "sha256": "b943532bc9a98f4ce8693a6aa940b7d49fbb9a8fed0e1c5a40485b211ee82b8b",
+     "size": 769210,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWI?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWJ": {
+   "pinned": "145e48cc634dcac926c742b7085665a6a5d700abd800e809efaf7cd222489a83",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWJ/2026-10-12T153606Z_145e48cc634d.json",
+     "retrieved_at": "2026-10-12T15:36:06Z",
+     "sha256": "145e48cc634dcac926c742b7085665a6a5d700abd800e809efaf7cd222489a83",
+     "size": 771145,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWJ?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWQ": {
+   "pinned": "98e4d8331656d455d0903a97eb21ab5943cb8ff994ff04c9b23e8fec5edf9690",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWQ/2026-10-12T153602Z_98e4d8331656.json",
+     "retrieved_at": "2026-10-12T15:36:02Z",
+     "sha256": "98e4d8331656d455d0903a97eb21ab5943cb8ff994ff04c9b23e8fec5edf9690",
+     "size": 778140,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWQ?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWU": {
+   "pinned": "bad6a514f88a7ffb1b0cfd914b7cbf0ef02c236cf2fe8565c8629c802a860921",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWU/2026-10-12T153559Z_bad6a514f88a.json",
+     "retrieved_at": "2026-10-12T15:35:59Z",
+     "sha256": "bad6a514f88a7ffb1b0cfd914b7cbf0ef02c236cf2fe8565c8629c802a860921",
+     "size": 774954,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWU?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWW": {
+   "pinned": "f9bb25643314556454848889a0fdcdf21561fd18176cd00be04e6e3e21e842cb",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWW/2026-10-12T153609Z_f9bb25643314.json",
+     "retrieved_at": "2026-10-12T15:36:09Z",
+     "sha256": "f9bb25643314556454848889a0fdcdf21561fd18176cd00be04e6e3e21e842cb",
+     "size": 771598,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWW?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWY": {
+   "pinned": "c2a0043a82ea7fd188f08031096caf828c65f7cb74035949969d3405cf9faed7",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWY/2026-10-12T153608Z_c2a0043a82ea.json",
+     "retrieved_at": "2026-10-12T15:36:08Z",
+     "sha256": "c2a0043a82ea7fd188f08031096caf828c65f7cb74035949969d3405cf9faed7",
+     "size": 705052,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWY?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/EWZ": {
+   "pinned": "88eb9bee03f9dfa9bfa11e918e565547cad7d31199c8691c83f9da44261405c7",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/EWZ/2026-10-12T153615Z_88eb9bee03f9.json",
+     "retrieved_at": "2026-10-12T15:36:15Z",
+     "sha256": "88eb9bee03f9dfa9bfa11e918e565547cad7d31199c8691c83f9da44261405c7",
+     "size": 711935,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWZ?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/FXI": {
+   "pinned": "84dd3d11fcc63a08e894d5dc1eed8c0d86716d1c999f167150574b48d4e5f4e4",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/FXI/2026-10-12T153616Z_84dd3d11fcc6.json",
+     "retrieved_at": "2026-10-12T15:36:16Z",
+     "sha256": "84dd3d11fcc63a08e894d5dc1eed8c0d86716d1c999f167150574b48d4e5f4e4",
+     "size": 610505,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/FXI?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/INDA": {
+   "pinned": "4db51e83a02f75b57ba4664e89fbdde2d9f65a4d0b5c802ac13ad9f031622392",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/INDA/2026-10-12T153618Z_4db51e83a02f.json",
+     "retrieved_at": "2026-10-12T15:36:18Z",
+     "sha256": "4db51e83a02f75b57ba4664e89fbdde2d9f65a4d0b5c802ac13ad9f031622392",
+     "size": 402959,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/INDA?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/NA.TO": {
+   "pinned": "fe0a269f6abe5ea690f7a93f31415cfada4c091f947a398ccadcb816ea70f527",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/NA.TO/2026-10-12T153545Z_fe0a269f6abe.json",
+     "retrieved_at": "2026-10-12T15:35:45Z",
+     "sha256": "fe0a269f6abe5ea690f7a93f31415cfada4c091f947a398ccadcb816ea70f527",
+     "size": 837049,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/NA.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/RY.TO": {
+   "pinned": "46cdc21a56d23775421edcbbb8c3926817941b74ce03cbe1caca4e282beab484",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/RY.TO/2026-10-12T153536Z_46cdc21a56d2.json",
+     "retrieved_at": "2026-10-12T15:35:36Z",
+     "sha256": "46cdc21a56d23775421edcbbb8c3926817941b74ce03cbe1caca4e282beab484",
+     "size": 829843,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/RY.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/SPY": {
+   "pinned": "befb97b1c9dfc2b231e85303b6069896c46127c5c029a97b06f008d3a1b8f4dd",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/SPY/2026-10-12T153550Z_befb97b1c9df.json",
+     "retrieved_at": "2026-10-12T15:35:50Z",
+     "sha256": "befb97b1c9dfc2b231e85303b6069896c46127c5c029a97b06f008d3a1b8f4dd",
+     "size": 857993,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/TD.TO": {
+   "pinned": "134817a05435944bd52751e2738523b6976aeec4cb1673d6fb871d0b2c3d9047",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/TD.TO/2026-10-12T153538Z_134817a05435.json",
+     "retrieved_at": "2026-10-12T15:35:38Z",
+     "sha256": "134817a05435944bd52751e2738523b6976aeec4cb1673d6fb871d0b2c3d9047",
+     "size": 832421,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/TD.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/XEG.TO": {
+   "pinned": "9bba93098167f9e24408e62ed3812ad2419aa9c6f0d0d28f7854bb9d2a2dc37e",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/XEG.TO/2026-10-12T153548Z_9bba93098167.json",
+     "retrieved_at": "2026-10-12T15:35:48Z",
+     "sha256": "9bba93098167f9e24408e62ed3812ad2419aa9c6f0d0d28f7854bb9d2a2dc37e",
+     "size": 695570,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/XEG.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/XLE": {
+   "pinned": "7343d3218dc73bd29c6822ed190a1249b4b4bb87c9828960815b48647d91bc70",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/XLE/2026-10-12T153552Z_7343d3218dc7.json",
+     "retrieved_at": "2026-10-12T15:35:52Z",
+     "sha256": "7343d3218dc73bd29c6822ed190a1249b4b4bb87c9828960815b48647d91bc70",
+     "size": 752646,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/XLF": {
+   "pinned": "0c9490488c984264948f7ff4cf7cbf8559496671a0ab0c40bc1585cd69ed878c",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/XLF/2026-10-12T153554Z_0c9490488c98.json",
+     "retrieved_at": "2026-10-12T15:35:54Z",
+     "sha256": "0c9490488c984264948f7ff4cf7cbf8559496671a0ab0c40bc1585cd69ed878c",
+     "size": 787359,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/ZEB.TO": {
+   "pinned": "4bf71aae96ebbcf42b2d38a1330a1efae6cb370bfa4f79b99e291bcd23e91bdc",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/ZEB.TO/2026-10-12T153547Z_4bf71aae96eb.json",
+     "retrieved_at": "2026-10-12T15:35:47Z",
+     "sha256": "4bf71aae96ebbcf42b2d38a1330a1efae6cb370bfa4f79b99e291bcd23e91bdc",
+     "size": 457069,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZEB.TO?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/^GSPTSE": {
+   "pinned": "316f67bbcf7d09f38e47abac2d89c8cfaea5740e83d9429d7c188152c4fbb4f8",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/^GSPTSE/2026-10-12T153535Z_316f67bbcf7d.json",
+     "retrieved_at": "2026-10-12T15:35:35Z",
+     "sha256": "316f67bbcf7d09f38e47abac2d89c8cfaea5740e83d9429d7c188152c4fbb4f8",
+     "size": 1116705,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPTSE?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  },
+  "yahoo/^VIX": {
+   "pinned": "8b4a8afeb89dbfeda63823628970adce15e0a4249e480580c344d1748a668d55",
+   "retrievals": [
+    {
+     "content_type": "application/json;charset=utf-8",
+     "path": "data/raw/yahoo/^VIX/2026-10-12T153555Z_8b4a8afeb89d.json",
+     "retrieved_at": "2026-10-12T15:35:55Z",
+     "sha256": "8b4a8afeb89dbfeda63823628970adce15e0a4249e480580c344d1748a668d55",
+     "size": 971640,
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=0&period2=4102444800&interval=1d&events=div%2Csplit&includeAdjustedClose=true"
+    }
+   ]
+  }
+ },
+ "version": 1
+}
